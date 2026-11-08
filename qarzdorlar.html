@@ -900,6 +900,12 @@ function renderRecordings(userId, recs){
   el.innerHTML = html;
 }
 
+// Qatordagi mijoz uchun (qarzdor obyektidan) faqat izoh (fayl yo'q) — index.html addIzohOnly bilan bir xil
+function izohRow(key){
+  var r = rows.filter(function(x){ return x.key===key; })[0];
+  if(!r) return;
+  showRecCommentModal(r.id, r.ism, r.filial, null, r.status==='otgan' ? r.otgan : r.otgan_brutto, r.wid);
+}
 // Qatordagi mijoz uchun (qarzdor obyektidan) yuklash
 function uploadRecRow(key){
   var r = rows.filter(function(x){ return x.key===key; })[0];
@@ -1044,6 +1050,9 @@ function render(list){
     html += '</div>';
     if(openId===r.key) html += '<div class="rec-wrap" id="rec-'+r.id+'"></div>';
     html += '<div class="acts">';
+    // 2026-11-09 (Asilbek): izoh (faylsiz) yozish — index.html'dagi chapga swipe «Izoh» bilan bir xil (addIzohOnly),
+    // lekin TUGMA: kompyuterda swipe qilib bo'lmaydi. Modal: izoh majburiy + ixtiyoriy budilnik, aros-recording-upload (izoh_only=true).
+    html += '<div onclick="event.stopPropagation();izohRow(\''+r.key+'\')">'+ic('pencil',14)+'Izoh</div>';
     html += '<div onclick="event.stopPropagation();uploadRecRow(\''+r.key+'\')">'+ic('paperclip',14)+'Yuklash</div>';
     if(r.tel) html += '<a href="tel:+'+esc(telNorm(r.tel))+'" onclick="event.stopPropagation()"><svg class="lu" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Qo\'ng\'iroq</a>';
     html += '<div class="pri" onclick="event.stopPropagation();openFilial(\''+r.wid+'\')"><svg class="lu" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>Filial sahifasi</div>';
