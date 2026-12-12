@@ -3373,20 +3373,30 @@ function renderDashNow(){
     html += '<div id="kassa-cards-placeholder"></div>';
   }
 
-  // 2026-12-12 (Asilbek): leaderboard — 2 guruh (ZAPCHAST va AKSESSUAR), har guruhda BARCHA filiallar (Top-5 emas), prognoz_foiz bo'yicha
+  // 2026-12-12 (Asilbek): leaderboard — 2 guruh: KATTA FILIALLAR (9 ta) va KICHIK FILIALLAR (9 ta), har guruhda hammasi, prognoz_foiz bo'yicha.
+  // Katta ro'yxati qo'lda (warehouse_id, dashboard id). Qolgan plan>0 va franshiza bo'lmagan filiallar — kichik. Franshiza kartasi faqat franshiza foydalanuvchisiga.
+  var KATTA_FILIALLAR = ['37','103','33','1','35','102','100','104','5']; // C8, Izza aks, Asosiy, Malika, Samarqand, Qarshi Bahor aks, 43-Do'kon, Qarshi shourum, Farg'ona
   if(allFiliallar && allFiliallar.length>0){
     var myWid = String(wid || userData.warehouse_id || '');
     var myProfil = (filialData && filialData.profil) ? filialData.profil : (filialData && filialData.is_franchise ? 'Franshiza' : 'Zapchast');
-    var lbProf = function(f){ return f.profil || (f.is_franchise ? 'Franshiza' : 'Zapchast'); };
+    var lbIsFr = function(f){ return f.is_franchise === true || f.profil === 'Franshiza'; };
+    var lbGroupOf = function(f){
+      if(lbIsFr(f)) return 'Franshiza';
+      if(KATTA_FILIALLAR.indexOf(String(f.warehouse_id)) >= 0) return 'Katta';
+      return (parseFloat(f.plan)||0) > 0 ? 'Kichik' : null;
+    };
     var medalColors = {1:'#e3b341',2:'#a8b0bd',3:'#c07a4b'};
-    var PROF_LBL = {Zapchast:'ZAPCHAST', Aksessuar:'AKSESSUAR', Franshiza:'FRANSHIZA'};
-    var PROF_CLR = {Zapchast:'var(--green)', Aksessuar:'var(--cyan)', Franshiza:'var(--violet)'};
-    // Guruhlar tartibi: foydalanuvchining o'z profili birinchi; Franshiza faqat franshiza foydalanuvchisiga ko'rinadi
-    var groups = ['Zapchast','Aksessuar'];
-    if(myProfil === 'Franshiza') groups.unshift('Franshiza');
-    else if(myProfil === 'Aksessuar') groups = ['Aksessuar','Zapchast'];
+    var GRP_LBL = {Katta:'KATTA FILIALLAR', Kichik:'KICHIK FILIALLAR', Franshiza:'FRANSHIZA'};
+    var GRP_CLR = {Katta:'var(--green)', Kichik:'var(--cyan)', Franshiza:'var(--violet)'};
+    var myGroup = null;
+    for(var gi=0; gi<allFiliallar.length; gi++){ if(String(allFiliallar[gi].warehouse_id)===myWid){ myGroup = lbGroupOf(allFiliallar[gi]); break; } }
+    if(!myGroup && myProfil === 'Franshiza') myGroup = 'Franshiza';
+    // Tartib: o'z guruhi birinchi
+    var groups = ['Katta','Kichik'];
+    if(myGroup === 'Kichik') groups = ['Kichik','Katta'];
+    if(myGroup === 'Franshiza') groups.unshift('Franshiza');
     groups.forEach(function(gp){
-      var sorted = allFiliallar.filter(function(f){ return lbProf(f) === gp; })
+      var sorted = allFiliallar.filter(function(f){ return lbGroupOf(f) === gp; })
         .sort(function(a,b){return (b.prognoz_foiz||0)-(a.prognoz_foiz||0);});
       if(sorted.length === 0) return;
       var myRank = 0;
@@ -3394,7 +3404,7 @@ function renderDashNow(){
       html+='<div class="lb-card">';
       html+='<div class="lb-hdr">';
       html+=ic('trophy',17,'var(--amber)');
-      html+='<div class="lb-ttl">Reyting <span style="color:'+PROF_CLR[gp]+';font-size:11px;font-weight:700;letter-spacing:.4px">'+PROF_LBL[gp]+'</span> <span style="color:var(--text3);font-size:11px;font-weight:600">'+sorted.length+' ta</span></div>';
+      html+='<div class="lb-ttl"><span style="color:'+GRP_CLR[gp]+';font-size:12px;font-weight:700;letter-spacing:.4px">'+GRP_LBL[gp]+'</span> <span style="color:var(--text3);font-size:11px;font-weight:600">'+sorted.length+' ta</span></div>';
       html+='<span class="lb-note">prognoz bo\'yicha</span>';
       html+='</div>';
       sorted.forEach(function(f,idx){
