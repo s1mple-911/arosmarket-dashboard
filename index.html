@@ -237,7 +237,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',sans-serif;
 [data-theme="dark"] .kechikish-badge.kech-bad{background:rgba(239,68,68,.25);color:#f87171}
 [data-theme="dark"] .kech-ok{background:rgba(34,197,94,.22);color:#4ade80}
 [data-theme="dark"] .tr-auto{background:rgba(99,102,241,.3);color:#a5b4fc}
-/* ============ Dashboard: leaderboard (Top-5) ============ */
+/* ============ Dashboard: leaderboard (barcha filiallar) ============ */
 .lb-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r-lg);padding:14px;margin-top:12px;box-shadow:var(--shadow-card)}
 .lb-hdr{display:flex;align-items:center;gap:8px;margin-bottom:12px}
 .lb-ttl{font-size:14px;font-weight:600;color:var(--text);letter-spacing:-.2px}
@@ -2731,7 +2731,7 @@ function loadFilialStats(cb){
     .catch(function(){filialData=null;if(cb) cb();});
 }
 
-// YANGI: Barcha filiallar ma'lumotini olish (Top-5 leaderboard uchun)
+// YANGI: Barcha filiallar ma'lumotini olish (leaderboard uchun)
 var allFiliallar = [];
 function loadAllFiliallar(cb){
   fetch(CEO_API+'?uid='+uid+'&_='+Date.now())
@@ -3366,76 +3366,87 @@ function renderDashNow(){
   html+='<div class="stat-card"><div class="sc-lbl">'+ic('calendar',13,'var(--text3)')+'Ertaga</div><div class="sc-val" style="color:var(--amber)">'+fmt(erS)+'</div><div class="sc-sub">'+ertagaFinal.length+' ta qarzdor</div></div>';
   html+='</div>';
 
-  // YANGI: Kassa info kartichkalari (Top-5 dan tepada)
+  // YANGI: Kassa info kartichkalari (leaderboard'dan tepada)
   if(window._kassaInfo){
     html += renderKassaCards(window._kassaInfo);
   } else {
     html += '<div id="kassa-cards-placeholder"></div>';
   }
 
-  // YANGI: Top-5 filiallar leaderboard (prognoz_foiz bo'yicha) — profil bo'yicha filtrlangan
+  // 2026-12-12 (Asilbek): leaderboard — 2 guruh: KATTA FILIALLAR (9 ta) va KICHIK FILIALLAR (9 ta), har guruhda hammasi, prognoz_foiz bo'yicha.
+  // Katta ro'yxati qo'lda (warehouse_id, dashboard id). Qolgan plan>0 va franshiza bo'lmagan filiallar — kichik. Franshiza kartasi faqat franshiza foydalanuvchisiga.
+  var KATTA_FILIALLAR = ['37','33','103','61','35','1','102','100','104']; // Asilbek ro'yxati 12.12: O'rikzor C8, Qarshi Asosiy, Izza aks, Izza zapchast, Samarqand, Malika 18A, Bahor aks, O'rikzor 43 aks, Qarshi Shourum aks
   if(allFiliallar && allFiliallar.length>0){
-    // Foydalanuvchining profil'ini aniqlash (filialData dan)
-    var myProfil = (filialData && filialData.profil) ? filialData.profil : (filialData && filialData.is_franchise ? 'Franshiza' : 'Zapchast');
-    // Faqat shu profilli filiallarni olamiz
-    var profileFiliallar = allFiliallar.filter(function(f){
-      var p = f.profil || (f.is_franchise ? 'Franshiza' : 'Zapchast');
-      return p === myProfil;
-    });
-    var sorted = profileFiliallar.slice().sort(function(a,b){return (b.prognoz_foiz||0)-(a.prognoz_foiz||0);});
     var myWid = String(wid || userData.warehouse_id || '');
-    var myRank = 0;
-    for(var i=0;i<sorted.length;i++){ if(String(sorted[i].warehouse_id)===myWid){ myRank=i+1; break; } }
-    var top5 = sorted.slice(0,5);
-    // 1-2-3 o'rin — Lucide medal/award ikonlari (emoji o'rniga)
+    var myProfil = (filialData && filialData.profil) ? filialData.profil : (filialData && filialData.is_franchise ? 'Franshiza' : 'Zapchast');
+    var lbIsFr = function(f){ return f.is_franchise === true || f.profil === 'Franshiza'; };
+    var lbGroupOf = function(f){
+      if(lbIsFr(f)) return 'Franshiza';
+      if(KATTA_FILIALLAR.indexOf(String(f.warehouse_id)) >= 0) return 'Katta';
+      return (parseFloat(f.plan)||0) > 0 ? 'Kichik' : null;
+    };
     var medalColors = {1:'#e3b341',2:'#a8b0bd',3:'#c07a4b'};
-    var profileLabel = myProfil === 'Franshiza' ? 'FRANSHIZA' : myProfil === 'Aksessuar' ? 'AKSESSUAR' : 'ZAPCHAST';
-    var profileColor = myProfil === 'Franshiza' ? 'var(--violet)' : myProfil === 'Aksessuar' ? 'var(--cyan)' : 'var(--green)';
-    html+='<div class="lb-card">';
-    html+='<div class="lb-hdr">';
-    html+=ic('trophy',17,'var(--amber)');
-    html+='<div class="lb-ttl">Top-5 <span style="color:'+profileColor+';font-size:11px;font-weight:700;letter-spacing:.4px">'+profileLabel+'</span></div>';
-    html+='<span class="lb-note">prognoz bo\'yicha</span>';
-    html+='</div>';
-    top5.forEach(function(f,idx){
-      var rank=idx+1;
-      var medal = medalColors[rank] ? ic('medal',20,medalColors[rank]) : ('<span>'+rank+'</span>');
-      var isMe=String(f.warehouse_id)===myWid;
-      var pfColor=(f.prognoz_foiz||0)>=100?'var(--green)':(f.prognoz_foiz||0)>=80?'var(--amber)':'var(--red)';
-      html+='<div class="lb-row'+(isMe?' me':'')+'">';
-      html+='<div class="lb-rank">'+medal+'</div>';
-      html+='<div style="flex:1;min-width:0">';
-      html+='<div class="lb-name">'+(f.filial||'—')+(isMe?' <span style="color:var(--blue);font-size:10px;font-weight:700;letter-spacing:.4px">SIZ</span>':'')+'</div>';
-      var hozFoiz = (f.foiz!=null && f.foiz!=='') ? f.foiz : ((f.plan>0) ? Math.round((f.bajarildi||0)/f.plan*100) : 0);
-      var hozColor = hozFoiz>=100?'var(--green)':hozFoiz>=70?'var(--amber)':'var(--red)';
-      html+='<div class="lb-sub">Hozirgi <span style="color:'+hozColor+';font-weight:600;font-variant-numeric:tabular-nums">'+hozFoiz+'%</span></div>';
+    var GRP_LBL = {Katta:'KATTA FILIALLAR', Kichik:'KICHIK FILIALLAR', Franshiza:'FRANSHIZA'};
+    var GRP_CLR = {Katta:'var(--green)', Kichik:'var(--cyan)', Franshiza:'var(--violet)'};
+    var myGroup = null;
+    for(var gi=0; gi<allFiliallar.length; gi++){ if(String(allFiliallar[gi].warehouse_id)===myWid){ myGroup = lbGroupOf(allFiliallar[gi]); break; } }
+    if(!myGroup && myProfil === 'Franshiza') myGroup = 'Franshiza';
+    // Tartib: o'z guruhi birinchi
+    var groups = ['Katta','Kichik'];
+    if(myGroup === 'Kichik') groups = ['Kichik','Katta'];
+    if(myGroup === 'Franshiza') groups.unshift('Franshiza');
+    groups.forEach(function(gp){
+      var sorted = allFiliallar.filter(function(f){ return lbGroupOf(f) === gp; })
+        .sort(function(a,b){return (b.prognoz_foiz||0)-(a.prognoz_foiz||0);});
+      if(sorted.length === 0) return;
+      var myRank = 0;
+      for(var i=0;i<sorted.length;i++){ if(String(sorted[i].warehouse_id)===myWid){ myRank=i+1; break; } }
+      html+='<div class="lb-card">';
+      html+='<div class="lb-hdr">';
+      html+=ic('trophy',17,'var(--amber)');
+      html+='<div class="lb-ttl"><span style="color:'+GRP_CLR[gp]+';font-size:12px;font-weight:700;letter-spacing:.4px">'+GRP_LBL[gp]+'</span> <span style="color:var(--text3);font-size:11px;font-weight:600">'+sorted.length+' ta</span></div>';
+      html+='<span class="lb-note">prognoz bo\'yicha</span>';
       html+='</div>';
-      html+='<div style="text-align:right;flex-shrink:0">';
-      html+='<div class="lb-pct" style="color:'+pfColor+'">'+(f.prognoz_foiz||0)+'%</div>';
-      html+='<div class="lb-pct-lbl">prognoz</div>';
-      html+='</div>';
+      sorted.forEach(function(f,idx){
+        var rank=idx+1;
+        var medal = medalColors[rank] ? ic('medal',20,medalColors[rank]) : ('<span>'+rank+'</span>');
+        var isMe=String(f.warehouse_id)===myWid;
+        var pfColor=(f.prognoz_foiz||0)>=100?'var(--green)':(f.prognoz_foiz||0)>=80?'var(--amber)':'var(--red)';
+        html+='<div class="lb-row'+(isMe?' me':'')+'">';
+        html+='<div class="lb-rank">'+medal+'</div>';
+        html+='<div style="flex:1;min-width:0">';
+        html+='<div class="lb-name">'+(f.filial||'—')+(isMe?' <span style="color:var(--blue);font-size:10px;font-weight:700;letter-spacing:.4px">SIZ</span>':'')+'</div>';
+        var hozFoiz = (f.foiz!=null && f.foiz!=='') ? f.foiz : ((f.plan>0) ? Math.round((f.bajarildi||0)/f.plan*100) : 0);
+        var hozColor = hozFoiz>=100?'var(--green)':hozFoiz>=70?'var(--amber)':'var(--red)';
+        html+='<div class="lb-sub">Hozirgi <span style="color:'+hozColor+';font-weight:600;font-variant-numeric:tabular-nums">'+hozFoiz+'%</span></div>';
+        html+='</div>';
+        html+='<div style="text-align:right;flex-shrink:0">';
+        html+='<div class="lb-pct" style="color:'+pfColor+'">'+(f.prognoz_foiz||0)+'%</div>';
+        html+='<div class="lb-pct-lbl">prognoz</div>';
+        html+='</div>';
+        html+='</div>';
+      });
+      // Motivatsion matn — faqat o'z guruhida
+      if(myRank>0){
+        var total=sorted.length;
+        var motivBg, motivBd, motivColor, motivIcon, motivText;
+        if(myRank===1){
+          motivBg='var(--tint-green)';motivBd='var(--tint-green-b)';motivColor='var(--green)';motivIcon='party-popper';
+          motivText='Tabriklaymiz! Siz '+myRank+'-o\'rindasiz. Birinchilikni saqlang!';
+        } else if(myRank<=3){
+          motivBg='var(--tint-amber)';motivBd='var(--tint-amber-b)';motivColor='var(--amber)';motivIcon='star';
+          motivText='Ajoyib! Siz '+myRank+'-o\'rindasiz. Yana ozgina harakat — birinchi bo\'lish mumkin!';
+        } else if(myRank<=5){
+          motivBg='var(--tint-blue)';motivBd='var(--tint-blue-b)';motivColor='var(--blue)';motivIcon='thumbs-up';
+          motivText='Top-5 dasiz! Siz '+myRank+'-o\'rindasiz ('+total+' dan). Yuqoriroqqa chiqing!';
+        } else {
+          motivBg='var(--tint-amber)';motivBd='var(--tint-amber-b)';motivColor='var(--amber)';motivIcon='flame';
+          motivText='Siz '+myRank+'-o\'rindasiz ('+total+' dan). Harakatni davom eting!';
+        }
+        html+='<div class="lb-motiv" style="background:'+motivBg+';border:0.5px solid '+motivBd+';color:'+motivColor+'">'+ic(motivIcon,15,'currentColor','flex-shrink:0')+'<span>'+motivText+'</span></div>';
+      }
       html+='</div>';
     });
-    // Motivatsion matn
-    if(myRank>0){
-      var total=sorted.length;
-      var motivBg, motivBd, motivColor, motivIcon, motivText;
-      if(myRank===1){
-        motivBg='var(--tint-green)';motivBd='var(--tint-green-b)';motivColor='var(--green)';motivIcon='party-popper';
-        motivText='Tabriklaymiz! Siz '+myRank+'-o\'rindasiz. Birinchilikni saqlang!';
-      } else if(myRank<=3){
-        motivBg='var(--tint-amber)';motivBd='var(--tint-amber-b)';motivColor='var(--amber)';motivIcon='star';
-        motivText='Ajoyib! Siz '+myRank+'-o\'rindasiz. Yana ozgina harakat — birinchi bo\'lish mumkin!';
-      } else if(myRank<=5){
-        motivBg='var(--tint-blue)';motivBd='var(--tint-blue-b)';motivColor='var(--blue)';motivIcon='thumbs-up';
-        motivText='Top-5 dasiz! Siz '+myRank+'-o\'rindasiz. Yuqoriroqqa chiqing!';
-      } else {
-        motivBg='var(--tint-amber)';motivBd='var(--tint-amber-b)';motivColor='var(--amber)';motivIcon='flame';
-        motivText='Siz '+myRank+'-o\'rindasiz ('+total+' dan). Harakatni davom eting!';
-      }
-      html+='<div class="lb-motiv" style="background:'+motivBg+';border:0.5px solid '+motivBd+';color:'+motivColor+'">'+ic(motivIcon,15,'currentColor','flex-shrink:0')+'<span>'+motivText+'</span></div>';
-    }
-    html+='</div>';
   }
   // So'nggi yangilanish vaqti
   if(filialData && (filialData.updated_at_str||filialData.updated_at)){
