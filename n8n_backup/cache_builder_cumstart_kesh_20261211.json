@@ -1,0 +1,2264 @@
+{
+ "id": "xgfB2F52mXZ5tJJk",
+ "name": "Aros Market - Cache Builder",
+ "active": true,
+ "isArchived": false,
+ "versionId": "64970144-3e62-48b9-a489-9faf84ba5685",
+ "activeVersionId": "64970144-3e62-48b9-a489-9faf84ba5685",
+ "triggerCount": 1,
+ "createdAt": "2026-04-22T09:52:54.177Z",
+ "updatedAt": "2026-11-07T17:31:58.549Z",
+ "settings": {
+  "executionOrder": "v1",
+  "availableInMCP": true,
+  "binaryMode": "separate"
+ },
+ "connections": {
+  "Every 1 Hour": {
+   "main": [
+    [
+     {
+      "node": "Get All Plans",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get All Plans": {
+   "main": [
+    [
+     {
+      "node": "Get All Warehouses",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get All Warehouses": {
+   "main": [
+    [
+     {
+      "node": "Get Filial Plan Half PG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Filial Plan Half PG": {
+   "main": [
+    [
+     {
+      "node": "Get Last Ombor PG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Last Ombor PG": {
+   "main": [
+    [
+     {
+      "node": "Get Y1 Archive PG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Y1 Archive PG": {
+   "main": [
+    [
+     {
+      "node": "Get All DayOffs",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get All DayOffs": {
+   "main": [
+    [
+     {
+      "node": "Get Filial Kassa PG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Filial Kassa PG": {
+   "main": [
+    [
+     {
+      "node": "Get SLA Map PG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get SLA Map PG": {
+   "main": [
+    [
+     {
+      "node": "Get Cum Start Kesh PG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Prepare Filials": {
+   "main": [
+    [
+     {
+      "node": "Loop Over Filials",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Debtors": {
+   "main": [
+    [
+     {
+      "node": "Get Transfers Created",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Transfers Created": {
+   "main": [
+    [
+     {
+      "node": "Get Transfers On Way",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Transfers On Way": {
+   "main": [
+    [
+     {
+      "node": "Get Transfers Canceled",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Transfers Canceled": {
+   "main": [
+    [
+     {
+      "node": "Get Brak Created",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Brak Created": {
+   "main": [
+    [
+     {
+      "node": "Get Brak On Way",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Brak On Way": {
+   "main": [
+    [
+     {
+      "node": "Get Brak Canceled",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Brak Canceled": {
+   "main": [
+    [
+     {
+      "node": "Get Cum End",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Cum End": {
+   "main": [
+    [
+     {
+      "node": "Cum Start keshdami?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Cum Start": {
+   "main": [
+    [
+     {
+      "node": "Cum Start",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get SW Saved": {
+   "main": [
+    [
+     {
+      "node": "Get SW Sent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get SW Sent": {
+   "main": [
+    [
+     {
+      "node": "Get SW Returned",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get SW Returned": {
+   "main": [
+    [
+     {
+      "node": "Get Confirmed",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Confirmed": {
+   "main": [
+    [
+     {
+      "node": "Get Sent",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Sent": {
+   "main": [
+    [
+     {
+      "node": "Get Received",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Warehouse Contacts PG": {
+   "main": [
+    [
+     {
+      "node": "Build Cache",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Build Cache": {
+   "main": [
+    [
+     {
+      "node": "Save to Postgres",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Save to Postgres": {
+   "main": [
+    [
+     {
+      "node": "Loop Over Filials",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Loop Over Filials": {
+   "main": [
+    [
+     {
+      "node": "Done",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Get Debtors",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Received": {
+   "main": [
+    [
+     {
+      "node": "Get Stock API",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Stock API": {
+   "main": [
+    [
+     {
+      "node": "Get Warehouse Contacts PG",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Get Cum Start Kesh PG": {
+   "main": [
+    [
+     {
+      "node": "Prepare Filials",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cum Start keshdami?": {
+   "main": [
+    [
+     {
+      "node": "Cum Start Kesh",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Get Cum Start",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cum Start Kesh": {
+   "main": [
+    [
+     {
+      "node": "Cum Start",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Cum Start": {
+   "main": [
+    [
+     {
+      "node": "Get SW Saved",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 0,7-23/2 * * *"
+      }
+     ]
+    }
+   },
+   "id": "8867734b-f095-4aca-8a99-188903bb24bb",
+   "name": "Every 1 Hour",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.3,
+   "position": [
+    -240,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "authentication": "serviceAccount",
+    "documentId": {
+     "__rl": true,
+     "value": "1C8jSEz38dQDn7uepyffJTfH-m2-zQRf1jlcW2e_t7pA",
+     "mode": "list"
+    },
+    "sheetName": {
+     "__rl": true,
+     "value": 720663752,
+     "mode": "list"
+    },
+    "options": {}
+   },
+   "id": "a23ed8ac-2fb5-4ccc-974c-ea1edbda67d8",
+   "name": "Get All Plans",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.7,
+   "position": [
+    0,
+    0
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "googleApi": {
+     "id": "eEaMBacOjYymTV9k",
+     "name": "Google Service Account account 2"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT DISTINCT warehouse_id, warehouse_name FROM warehouse_contacts",
+    "options": {}
+   },
+   "id": "bfe37357-db78-458b-b560-1ff9bad7b732",
+   "name": "Get All Warehouses",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    0,
+    160
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "-- 2026-10-09: filial_bajarildi_ayirish FULL JOIN (override yo'q filial uchun ham ayirish keladi)\nWITH f AS (\n  SELECT warehouse_id::text AS warehouse_id, oy_yarim::int AS oy_yarim, plan, qarz_limit, hodim_plan, fiksa\n  FROM filial_plan_half\n  WHERE yil = EXTRACT(YEAR FROM (NOW() + INTERVAL '5 hours'))::int\n    AND oy = EXTRACT(MONTH FROM (NOW() + INTERVAL '5 hours'))::int\n), a AS (\n  SELECT warehouse_id::text AS warehouse_id, oy_yarim::int AS oy_yarim, SUM(summa) AS summa, SUM(COALESCE(qoshish, 0)) AS qoshish\n  FROM filial_bajarildi_ayirish\n  WHERE yil = EXTRACT(YEAR FROM (NOW() + INTERVAL '5 hours'))::int\n    AND oy = EXTRACT(MONTH FROM (NOW() + INTERVAL '5 hours'))::int\n  GROUP BY warehouse_id, oy_yarim\n)\nSELECT COALESCE(f.warehouse_id, a.warehouse_id) AS warehouse_id,\n       COALESCE(f.oy_yarim, a.oy_yarim) AS oy_yarim,\n       f.plan, f.qarz_limit, f.hodim_plan, f.fiksa,\n       COALESCE(a.summa, 0) AS bajarildi_ayirish,\n       COALESCE(a.qoshish, 0) AS bajarildi_qoshish\nFROM f FULL OUTER JOIN a ON a.warehouse_id = f.warehouse_id AND a.oy_yarim = f.oy_yarim",
+    "options": {}
+   },
+   "id": "17e85f3e-dec9-4499-aa93-4e580f137be2",
+   "name": "Get Filial Plan Half PG",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    0,
+    224
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT \n  warehouse_id::text AS warehouse_id,\n  MAX((data->>'ombor_summa_usd')::numeric) AS ombor_usd,\n  MAX((data->>'ombor_mahsulot_soni')::numeric) AS ombor_soni\nFROM (\n  SELECT warehouse_id, data FROM cache_filial WHERE (data->>'ombor_summa_usd')::numeric > 0\n  UNION ALL\n  SELECT warehouse_id, data FROM cache_filial_history WHERE (data->>'ombor_summa_usd')::numeric > 0\n) t\nGROUP BY warehouse_id",
+    "options": {}
+   },
+   "id": "be17b06f-53fc-45f7-8215-05b966b02a0c",
+   "name": "Get Last Ombor PG",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    0,
+    288
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT \n  warehouse_id::text AS warehouse_id,\n  (data->>'orders_summa')::numeric AS tushum,\n  (data->>'returns_summa')::numeric AS qaytarilgan,\n  (data->>'bajarildi')::numeric AS bajarildi\nFROM cache_filial_history\nWHERE yil = EXTRACT(YEAR FROM (NOW() + INTERVAL '5 hours'))::int\n  AND oy = EXTRACT(MONTH FROM (NOW() + INTERVAL '5 hours'))::int\n  AND oy_yarim = 1",
+    "options": {}
+   },
+   "id": "5aac6689-ec9d-4750-9218-e633db7a307a",
+   "name": "Get Y1 Archive PG",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    0,
+    352
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "authentication": "serviceAccount",
+    "documentId": {
+     "__rl": true,
+     "value": "1C8jSEz38dQDn7uepyffJTfH-m2-zQRf1jlcW2e_t7pA",
+     "mode": "list"
+    },
+    "sheetName": {
+     "__rl": true,
+     "value": "DayOff",
+     "mode": "name"
+    },
+    "options": {}
+   },
+   "id": "e2d05875-5837-4dcd-ab81-b5e952e97a30",
+   "name": "Get All DayOffs",
+   "type": "n8n-nodes-base.googleSheets",
+   "typeVersion": 4.7,
+   "position": [
+    0,
+    448
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "googleApi": {
+     "id": "t4WuBBWpxEo9jD2l",
+     "name": "Google Service Account account"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT fd.cachier_warehouse AS warehouse_id, COALESCE(SUM(CASE WHEN fd.status = 'closed' THEN fd.plan_to_cachier ELSE 0 END), 0) AS turgan_pul, COUNT(CASE WHEN fd.status = 'closed' THEN 1 END) AS turgan_kun FROM filial_documents fd JOIN cachiers c ON c.id = fd.cachier_id AND c.is_kassa = FALSE WHERE fd.current_holder_id = fd.cachier_id GROUP BY fd.cachier_warehouse",
+    "options": {}
+   },
+   "id": "246a937c-8ef5-49fc-a693-3a9df19a89d6",
+   "name": "Get Filial Kassa PG",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    0,
+    608
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT src_wid, dst_wid, delivery_times FROM warehouse_sla_outbound WHERE jsonb_array_length(delivery_times) > 0",
+    "options": {}
+   },
+   "id": "82e7c955-6982-4f0a-a262-25b02d7ddc69",
+   "name": "Get SLA Map PG",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    0,
+    704
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "// BI-MONTHLY MANTIQ + YOPILGAN SANA\nconst nowUTC = new Date();\nconst nowUZB = new Date(nowUTC.getTime() + 5*60*60*1000);\nconst queryOy = nowUZB.getUTCMonth() + 1;\nconst queryYil = nowUZB.getUTCFullYear();\nconst bugun = nowUZB.getUTCDate();\nconst oyOxiri = new Date(nowUZB.getUTCFullYear(), nowUZB.getUTCMonth()+1, 0);\nconst oyKunlari = oyOxiri.getUTCDate();\n\nconst oyYarim = bugun <= 15 ? 1 : 2;\nconst yarimStartKun = oyYarim === 1 ? 1 : 16;\nconst yarimEndKun = oyYarim === 1 ? 15 : oyKunlari;\nconst yarimKunlari = yarimEndKun - yarimStartKun + 1;\n\nconst mm = ('0' + queryOy).slice(-2);\nconst yarimStartDate = queryYil + '-' + mm + '-' + ('0' + yarimStartKun).slice(-2);\nconst effEnd = Math.min(bugun, yarimEndKun);\nconst yarimEndDate = queryYil + '-' + mm + '-' + ('0' + effEnd).slice(-2);\n\nconst oyStartDate = queryYil + '-' + mm + '-01';\n\nconst yilStartDate = queryYil + '-01-01';\nconst bugunDate = nowUZB.toISOString().split('T')[0];\n\nconst cumStartDate = queryYil + '-01-01';\nlet prevEndDate;\nif (oyYarim === 1) {\n  if (queryOy === 1) {\n    prevEndDate = (queryYil-1) + '-12-31';\n  } else {\n    const prevOyOxiri = new Date(Date.UTC(queryYil, queryOy-1, 0)).getUTCDate();\n    prevEndDate = queryYil + '-' + ('0'+(queryOy-1)).slice(-2) + '-' + ('0'+prevOyOxiri).slice(-2);\n  }\n} else {\n  prevEndDate = queryYil + '-' + mm + '-15';\n}\n\nconst metabaseEndDate = nowUZB.toISOString().split('T')[0];\nconst metabase30DaysAgo = new Date(nowUZB.getTime() - 30*24*60*60*1000);\nconst metabaseStartDate = metabase30DaysAgo.toISOString().split('T')[0];\n\nconst allPlans = $('Get All Plans').all();\nconst seen = {};\nconst filiallar = [];\n\nconst AKSESSUAR_MAP = { '100': '71', '102': '91', '103': '73', '104': '75' };\nconst BRAK_OVERRIDE = { '4': '8', '1': '7' };\nconst getBrakWid = (wid) => BRAK_OVERRIDE[String(wid)] || String(parseInt(wid) + 1);\n\nconst FRANCHISE_MAP = {\n  '65': \"Aviasozlar Bozori\",\n  '67': \"Farhod bozori\",\n  '69': \"Nukus Markaziy bozori\",\n  '77': \"Buxoro Kitoblar Olami\",\n  '79': \"Chorsu Bozori\",\n  '81': \"Kattaqorgon Eski shahar\",\n  '83': \"Buyuk Ipak Yoli metro\",\n  '25': \"Nukus\"\n};\nconst FRANCHISE_PLAN = 100000000;\n\nconst parseNum = (v) => {\n  if (v === null || v === undefined || v === '') return 0;\n  return parseFloat(String(v).replace(/\\s/g,'').replace(/,/g,'')) || 0;\n};\n\n// admin.html override map: warehouse_id-oy_yarim\nconst planOvMap = {};\ntry {\n  const ovRows = $('Get Filial Plan Half PG').all().map(r => r.json);\n  for (const o of ovRows) {\n    if (!o || o.warehouse_id == null) continue;\n    planOvMap[String(o.warehouse_id) + '-' + String(o.oy_yarim)] = o;\n  }\n} catch(e) {}\n\n// 2026-12-11 (Asilbek): Cum Start kesh — cachier-report(01.01 -> prev_end_date) kuniga 1 marta so'raladi,\n// qolgan ishga tushishlarda cache_filial.data.cum_start_kesh dan olinadi (sana = bugun va prev_end_date mos bo'lsa)\nconst cumKeshMap = {};\ntry {\n  for (const r of $('Get Cum Start Kesh PG').all()) {\n    const o = r.json;\n    if (!o || o.warehouse_id == null || !o.kesh) continue;\n    const k = (typeof o.kesh === 'string') ? JSON.parse(o.kesh) : o.kesh;\n    if (k && typeof k === 'object') cumKeshMap[String(o.warehouse_id) + '-' + String(o.oy_yarim)] = k;\n  }\n} catch(e) {}\n\nlet allDayOffsRaw = [];\ntry { allDayOffsRaw = $('Get All DayOffs').all(); } catch(e) {}\nconst globalDayOffs = [];\nconst widDayOffs = {};\nfor (const r of allDayOffsRaw) {\n  const d = r.json;\n  const sana = String(d.sana || '').trim();\n  if (!sana) continue;\n  const parts = sana.split('-');\n  if (parts.length !== 3) continue;\n  const dYil = parseInt(parts[0]);\n  const dOy = parseInt(parts[1]);\n  const dKun = parseInt(parts[2]);\n  if (dYil !== queryYil || dOy !== queryOy) continue;\n  const dWid = String(parseInt(d.warehouse_id) || 0);\n  const reason = String(d.reason || '').trim().toLowerCase() || 'bayram';\n  const entry = { sana, kun: dKun, reason, warehouse_id: parseInt(dWid) };\n  if (dWid === '0') {\n    globalDayOffs.push(entry);\n  } else {\n    if (!widDayOffs[dWid]) widDayOffs[dWid] = [];\n    widDayOffs[dWid].push(entry);\n  }\n}\n\nconst getDayOffsForFilial = (wid) => {\n  const local = widDayOffs[wid] || [];\n  const all = globalDayOffs.concat(local);\n  const seenKun = {};\n  const uniq = [];\n  for (const e of all) {\n    if (seenKun[e.kun]) continue;\n    seenKun[e.kun] = true;\n    uniq.push(e);\n  }\n  return uniq.sort((a,b) => a.kun - b.kun);\n};\n\nconst attachOverride = (obj) => {\n  const ov = planOvMap[String(obj.warehouse_id) + '-' + String(oyYarim)];\n  if (ov) {\n    obj.ov_plan = parseNum(ov.plan);\n    obj.ov_qarz_limit = parseNum(ov.qarz_limit);\n    obj.ov_hodim_plan = parseNum(ov.hodim_plan);\n    obj.ov_fiksa = parseNum(ov.fiksa);\n    obj.has_plan_override = obj.ov_plan > 0;\n    obj.ov_bajarildi_ayirish = parseNum(ov.bajarildi_ayirish);\n    obj.ov_bajarildi_qoshish = parseNum(ov.bajarildi_qoshish);\n  } else {\n    obj.ov_plan = 0; obj.ov_qarz_limit = 0; obj.ov_hodim_plan = 0; obj.ov_fiksa = 0;\n    obj.ov_bajarildi_ayirish = 0;\n    obj.ov_bajarildi_qoshish = 0;\n    obj.has_plan_override = false;\n  }\n  const kesh = cumKeshMap[String(obj.warehouse_id) + '-' + String(oyYarim)];\n  if (kesh && kesh.prev_end_date === prevEndDate && kesh.sana === bugunDate\n      && kesh.report && typeof kesh.report === 'object' && Object.keys(kesh.report).length > 0) {\n    obj.cum_start_kesh_ok = true; obj.cum_start_kesh = kesh;\n  } else {\n    obj.cum_start_kesh_ok = false; obj.cum_start_kesh = null;\n  }\n  return obj;\n};\n\nfor (const item of allPlans) {\n  const p = item.json;\n  const wid = String(p.warehouse_id || '');\n  if (!wid || seen[wid]) continue;\n  const pOy = parseInt(p['Oy raqami'] || 0);\n  const pYil = parseInt(p['Yil'] || p['col_1'] || 0);\n  if (pOy !== queryOy || pYil !== queryYil) continue;\n  const profil = String(p.profil || p.Profil || 'Zapchast').trim();\n\n  let apiWid = wid;\n  if (profil === 'Aksessuar') {\n    apiWid = AKSESSUAR_MAP[wid] || wid;\n  }\n  const skipAros = false;\n\n  seen[wid] = true;\n  filiallar.push(attachOverride({\n    warehouse_id: wid, api_warehouse_id: apiWid, skip_aros: skipAros,\n    brak_warehouse_id: getBrakWid(apiWid),\n    filial: p.Filial || p.filial || '',\n    plan: parseNum(p.Plan), oy: p.Oy || '',\n    oy_raqami: queryOy, yil: queryYil, profil: profil,\n    qarz_limit: parseNum(p.Qarz_limit || p.qarz_limit),\n    savdo_fakt: parseNum(p.Savdo_Fakt || p.savdo_fakt),\n    qarz_fakt: parseNum(p.Qarz_fakt || p.qarz_fakt),\n    is_franchise: false, day_offs: getDayOffsForFilial(wid),\n    oy_yarim: oyYarim, yarim_start_kun: yarimStartKun, yarim_end_kun: yarimEndKun,\n    yarim_kunlari: yarimKunlari, yarim_start_date: yarimStartDate,\n    yarim_end_date: yarimEndDate, oy_start_date: oyStartDate, oy_kunlari: oyKunlari,\n    yil_start_date: yilStartDate, bugun_date: bugunDate,\n    cum_start_date: cumStartDate, prev_end_date: prevEndDate,\n    metabase_start_date: metabaseStartDate, metabase_end_date: metabaseEndDate\n  }));\n}\n\nconst OY_NAMES = ['Yanvar','Fevral','Mart','Aprel','May','Iyun','Iyul','Avgust','Sentabr','Oktabr','Noyabr','Dekabr'];\nconst allWarehouses = $('Get All Warehouses').all().map(r => r.json);\nfor (const fwid of Object.keys(FRANCHISE_MAP)) {\n  const wid = String(fwid);\n  if (!wid || seen[wid]) continue;\n  seen[wid] = true;\n  let frName = String(FRANCHISE_MAP[wid] || '').trim();\n  if (!frName) {\n    const wInfo = allWarehouses.find(w => String(w.warehouse_id) === wid);\n    frName = (wInfo && wInfo.warehouse_name) ? wInfo.warehouse_name : ('Franshiza ' + wid);\n  }\n  filiallar.push(attachOverride({\n    warehouse_id: wid, api_warehouse_id: wid, skip_aros: false,\n    brak_warehouse_id: getBrakWid(wid),\n    filial: frName, plan: FRANCHISE_PLAN, oy: OY_NAMES[queryOy-1],\n    oy_raqami: queryOy, yil: queryYil, profil: 'Franshiza',\n    qarz_limit: 0, savdo_fakt: 0, qarz_fakt: 0, is_franchise: true,\n    day_offs: getDayOffsForFilial(wid),\n    oy_yarim: oyYarim, yarim_start_kun: yarimStartKun, yarim_end_kun: yarimEndKun,\n    yarim_kunlari: yarimKunlari, yarim_start_date: yarimStartDate,\n    yarim_end_date: yarimEndDate, oy_start_date: oyStartDate, oy_kunlari: oyKunlari,\n    yil_start_date: yilStartDate, bugun_date: bugunDate,\n    cum_start_date: cumStartDate, prev_end_date: prevEndDate,\n    metabase_start_date: metabaseStartDate, metabase_end_date: metabaseEndDate\n  }));\n}\n\nreturn filiallar.map(f => ({ json: f }));"
+   },
+   "id": "e45abdd7-d4e4-469d-9cdb-2d5581af972d",
+   "name": "Prepare Filials",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    240,
+    0
+   ]
+  },
+  {
+   "parameters": {},
+   "id": "34f50611-c54f-4187-b270-3d68077c45da",
+   "name": "Done",
+   "type": "n8n-nodes-base.noOp",
+   "typeVersion": 1,
+   "position": [
+    832,
+    112
+   ]
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v3/report/debtors-list/?page=1&page_size=5000&report_date={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "71987b49-5beb-4f88-b6bb-d07c1b4368a3",
+   "name": "Get Debtors",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    -384
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=5000&ordering=-id&status=created&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "e7fe45ea-f7c5-4e91-bf85-6785567fecd2",
+   "name": "Get Transfers Created",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    -240
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=4000&ordering=-id&status=on_way&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "f8c36a24-f6ee-46c4-8e0a-3a12cb1b79dd",
+   "name": "Get Transfers On Way",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    -112
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=4000&ordering=-id&status=returned&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "49284790-4df6-468b-9921-2a41aeffb2ef",
+   "name": "Get Transfers Canceled",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    16
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=2000&ordering=-id&status=created&warehouse={{$('Loop Over Filials').item.json.brak_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "82ec420d-4c45-476a-a28c-ec477e89bb50",
+   "name": "Get Brak Created",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    400,
+    -224
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=1000&ordering=-id&status=on_way&warehouse={{$('Loop Over Filials').item.json.brak_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "b6b60f5a-e666-407f-a72e-2f33fbb19d1d",
+   "name": "Get Brak On Way",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    400,
+    -96
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=1000&ordering=-id&status=returned&warehouse={{$('Loop Over Filials').item.json.brak_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "83c69d4e-ee82-463b-b395-0c21f8c6fff2",
+   "name": "Get Brak Canceled",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    400,
+    32
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/billing/cachier-report/?start_date={{$('Loop Over Filials').item.json.cum_start_date}}&end_date={{$('Loop Over Filials').item.json.bugun_date}}&warehouse_id={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "c685de69-58f6-43a6-8954-c839818ecf7c",
+   "name": "Get Cum End",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    160
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/billing/cachier-report/?start_date={{$('Loop Over Filials').item.json.cum_start_date}}&end_date={{$('Loop Over Filials').item.json.prev_end_date}}&warehouse_id={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "7711219a-e55a-46a6-a0bb-8b72bae5b2ed",
+   "name": "Get Cum Start",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    400,
+    352
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/sales-window/?page=1&page_size=4000&status=saved&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{$('Loop Over Filials').item.json.yarim_start_date}}&created_datetime_before={{$('Loop Over Filials').item.json.yarim_end_date}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "4fba3bb1-6c9f-404d-a746-24bcd1f05ede",
+   "name": "Get SW Saved",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    288
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/sales-window/?page=1&page_size=4000&status=sent&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{$('Loop Over Filials').item.json.yarim_start_date}}&created_datetime_before={{$('Loop Over Filials').item.json.yarim_end_date}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "0da2cde6-4b10-4600-b02e-8f4e452c1cfa",
+   "name": "Get SW Sent",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    416
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/sales-window/?page=1&page_size=4000&status=returned&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{$('Loop Over Filials').item.json.yil_start_date}}&created_datetime_before={{$('Loop Over Filials').item.json.bugun_date}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "9c679cd6-eea3-4527-a3eb-58c74906e6a1",
+   "name": "Get SW Returned",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    544
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/orders/?page=1&page_size=4000&ordering=-id&status=created&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{new Date(new Date().getTime()+5*60*60*1000).getUTCFullYear()}}-01-01&created_datetime_before={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "09c843fa-c477-44e1-8bcd-b32daebc672d",
+   "name": "Get Confirmed",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    672
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/orders/?page=1&page_size=4000&status=send&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{new Date(new Date().getTime()+5*60*60*1000).getUTCFullYear()}}-01-01&created_datetime_before={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "19cb624a-ec85-45bd-8231-6493d96d8b92",
+   "name": "Get Sent",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    800
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/v2/report/profit-summary/?start_date={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}&end_date={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     },
+     "timeout": 90000
+    }
+   },
+   "id": "7d9c9555-ba35-4b3a-8435-f9efbf98c65b",
+   "name": "Get Stock API",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    624,
+    928
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "SELECT warehouse_id, warehouse_name, ism, telefon FROM warehouse_contacts",
+    "options": {}
+   },
+   "id": "790673e5-3e8f-44fb-95fa-71c7b22436f6",
+   "name": "Get Warehouse Contacts PG",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    864,
+    800
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "jsCode": "\nlet filial = null;\ntry {\n  filial = $('Loop Over Filials').item.json;\n} catch(e) {\n  try { filial = $('Loop Over Filials').first().json; } catch(e2) { filial = $json; }\n}\nif (!filial || !filial.warehouse_id) {\n  throw new Error('Filial mavjud emas');\n}\n\nconst warehouseId = parseInt(filial.warehouse_id || 0);\nconst apiWarehouseId = parseInt(filial.api_warehouse_id || warehouseId);\nconst brakWarehouseId = parseInt(filial.brak_warehouse_id || (apiWarehouseId + 1));\nconst profil = filial.profil || 'Zapchast';\nconst isFranchise = filial.is_franchise === true || profil === 'Franshiza';\nconst isAksessuar = profil === 'Aksessuar';\nconst skipAros = filial.skip_aros === true;\nconst dayOffs = filial.day_offs || [];\n\nconst oyYarim = parseInt(filial.oy_yarim) || 1;\nconst yarimStartKun = parseInt(filial.yarim_start_kun) || 1;\nconst yarimEndKun = parseInt(filial.yarim_end_kun) || 15;\nconst yarimKunlari = parseInt(filial.yarim_kunlari) || 15;\nconst oyKunlari = parseInt(filial.oy_kunlari) || 31;\n\nconst nowUTC = new Date();\nconst nowUZB = new Date(nowUTC.getTime() + 5*60*60*1000);\nconst bugunStr = nowUZB.toISOString().split('T')[0];\nconst bugun = nowUZB.getUTCDate();\nconst hh = ('0'+nowUZB.getUTCHours()).slice(-2);\nconst mm = ('0'+nowUZB.getUTCMinutes()).slice(-2);\nconst updated_at_str = hh + ':' + mm;\n\nconst bugunYarim = Math.max(1, Math.min(bugun - yarimStartKun + 1, yarimKunlari));\n\nconst dayOffKunSet = new Set(dayOffs.map(d => d.kun));\nconst dayOffSoni = dayOffKunSet.size;\n\nlet yarimIshKunlari = 0;\nfor (let d = yarimStartKun; d <= yarimEndKun; d++) {\n  if (!dayOffKunSet.has(d)) yarimIshKunlari++;\n}\nyarimIshKunlari = Math.max(1, yarimIshKunlari);\n\nlet bugunYarimIshKun = 0;\nfor (let d = yarimStartKun; d < bugun; d++) {\n  if (d > yarimEndKun) break;\n  if (!dayOffKunSet.has(d)) bugunYarimIshKun++;\n}\n\nconst bugunDayOff = dayOffKunSet.has(bugun);\n\nconst safeFirst = (nodeName, fallback) => {\n  try {\n    const r = $(nodeName).first();\n    return r && r.json ? r.json : fallback;\n  } catch(e) { return fallback; }\n};\n\nlet filialdaTurganPul = 0;\nlet filialdaTurganKun = 0;\ntry {\n  const fkRows = $('Get Filial Kassa PG').all();\n  for (const r of fkRows) {\n    if (String(r.json.warehouse_id) === String(apiWarehouseId)) {\n      filialdaTurganPul = parseFloat(r.json.turgan_pul) || 0;\n      filialdaTurganKun = parseInt(r.json.turgan_kun) || 0;\n      break;\n    }\n  }\n} catch(e) {}\n\nlet omborSummaUsd = 0;\nlet omborMahsulotSoni = 0;\nlet omborBrakUsd = 0;\nlet omborSource = 'profit_api';\nlet apiOk = false;\n// 2026-11-07: Metabase stock kartasi ishlamay qolgan edi (fallback_cache = tarixiy MAX, eskirgan).\n// Manba endi Aros profit-summary API: total_stock_value (USD, joriy qoldiq) — Pravodka Aylanma Snapshot bilan bir xil.\ntry {\n  const st = safeFirst('Get Stock API', {});\n  if (st && st.total_stock_value !== undefined && st.total_stock_value !== null) {\n    apiOk = true;\n    omborSummaUsd = Math.round((parseFloat(st.total_stock_value) || 0) * 100) / 100;\n    omborBrakUsd = Math.round((parseFloat(st.total_broken_value) || 0) * 100) / 100;\n  }\n} catch(e) { apiOk = false; }\ntry {\n  const omborRows = $('Get Last Ombor PG').all();\n  for (const r of omborRows) {\n    if (String(r.json.warehouse_id) === String(warehouseId)) {\n      const fbUsd = parseFloat(r.json.ombor_usd) || 0;\n      const fbSoni = parseInt(r.json.ombor_soni) || 0;\n      omborMahsulotSoni = fbSoni;               // API mahsulot sonini bermaydi — oxirgi keshdan\n      if (!apiOk && fbUsd > 0) { omborSummaUsd = fbUsd; omborSource = 'fallback_cache'; }\n      break;\n    }\n  }\n} catch(e) {}\n\nconst whContacts = {};\ntry {\n  const wc = $('Get Warehouse Contacts PG').all();\n  for (const r of wc) {\n    whContacts[String(r.json.warehouse_id)] = {\n      ism: r.json.ism || '', telefon: r.json.telefon || '',\n      warehouse_name: r.json.warehouse_name || ''\n    };\n  }\n} catch(e) {}\n\nconst slaMap = {};\ntry {\n  const slaRows = $('Get SLA Map PG').all();\n  for (const r of slaRows) {\n    const key = String(r.json.src_wid) + '-' + String(r.json.dst_wid);\n    let dt = r.json.delivery_times;\n    if (typeof dt === 'string') { try { dt = JSON.parse(dt); } catch(e) { dt = []; } }\n    slaMap[key] = dt || [];\n  }\n} catch(e) {}\n\nconst calcEta = (srcWid, dstWid, sentAtIso) => {\n  if (!sentAtIso || !srcWid || !dstWid) return null;\n  // Avval to'g'ri yo'nalish (src->dst), topilmasa teskari (dst->src) fallback\n  let intervals = slaMap[String(srcWid) + '-' + String(dstWid)];\n  if (!intervals || intervals.length === 0) intervals = slaMap[String(dstWid) + '-' + String(srcWid)];\n  if (!intervals || intervals.length === 0) return null;\n  const m = sentAtIso.match(/^(\\d{4})-(\\d{2})-(\\d{2})T(\\d{2}):(\\d{2}):(\\d{2})/);\n  if (!m) return null;\n  const sYil = parseInt(m[1]);\n  const sOy = parseInt(m[2]);\n  const sKun = parseInt(m[3]);\n  const sH = parseInt(m[4]);\n  const sM = parseInt(m[5]);\n  const sS = parseInt(m[6]);\n  const sentMinOfDay = sH*60 + sM;\n  let pick = null;\n  for (const iv of intervals) {\n    const st = String(iv.start_time||'00:00:00').split(':');\n    const et = String(iv.end_time||'23:59:59').split(':');\n    const stMin = parseInt(st[0])*60 + parseInt(st[1]);\n    const etMin = parseInt(et[0])*60 + parseInt(et[1]);\n    if (sentMinOfDay >= stMin && sentMinOfDay <= etMin) { pick = iv; break; }\n  }\n  if (!pick) pick = intervals[0];\n  const baseUTC0 = new Date(Date.UTC(sYil, sOy-1, sKun, sH, sM, sS));\n  const delivMin = (pick.delivery_minute != null && pick.delivery_minute !== '') ? parseInt(pick.delivery_minute) : null;\n  if (delivMin != null && !isNaN(delivMin)) {\n    const tU = new Date(baseUTC0.getTime() + delivMin*60000);\n    return tU.getUTCFullYear()+'-'+('0'+(tU.getUTCMonth()+1)).slice(-2)+'-'+('0'+tU.getUTCDate()).slice(-2)+'T'+('0'+tU.getUTCHours()).slice(-2)+':'+('0'+tU.getUTCMinutes()).slice(-2)+':00+05:00';\n  }\n  const daysAfter = parseInt(pick.days_after) || 0;\n  const delivAt = String(pick.deliver_at || '00:00:00').split(':');\n  const dH = parseInt(delivAt[0]) || 0;\n  const dM = parseInt(delivAt[1]) || 0;\n  const baseUTC = new Date(Date.UTC(sYil, sOy-1, sKun, sH, sM, sS));\n  const targetUTC = new Date(baseUTC.getTime() + daysAfter*86400000);\n  const targetYil = targetUTC.getUTCFullYear();\n  const targetOy = ('0'+(targetUTC.getUTCMonth()+1)).slice(-2);\n  const targetKun = ('0'+targetUTC.getUTCDate()).slice(-2);\n  const targetH = ('0'+dH).slice(-2);\n  const targetM = ('0'+dM).slice(-2);\n  return targetYil + '-' + targetOy + '-' + targetKun + 'T' + targetH + ':' + targetM + ':00+05:00';\n};\n\nconst cumEndRaw = safeFirst('Get Cum End', {});\nconst cumStartRaw = safeFirst('Cum Start', {}); // 2026-12-11: NoOp — keshdan yoki Get Cum Start (HTTP) dan\nlet cumEndRep = {};\nlet cumStartRep = {};\nif (cumEndRaw && cumEndRaw.results && cumEndRaw.results.length > 0) cumEndRep = cumEndRaw.results[0].report || {};\nif (cumStartRaw && cumStartRaw.results && cumStartRaw.results.length > 0) cumStartRep = cumStartRaw.results[0].report || {};\n\nconst calcRep = (r) => parseFloat(r.completed_cash||0) + parseFloat(r.completed_cashback||0) + parseFloat(r.completed_wallet||0) + parseFloat(r.pending_wallet||0);\nconst cumEndOrders = calcRep(cumEndRep);\nconst cumEndReturns = parseFloat(cumEndRep.total_returns||0);\n// 2026-12-11: Cum Start kesh — keyingi ishga tushishlar uchun data.cum_start_kesh ga yoziladi (kuniga 1 marta yangi so'raladi)\nlet cumStartKesh = null;\nlet cumStartSource = 'api';\ntry {\n  if (cumStartRaw && cumStartRaw._kesh === true) {\n    cumStartSource = 'kesh';\n    cumStartKesh = (filial.cum_start_kesh_ok && filial.cum_start_kesh) ? filial.cum_start_kesh : null;\n  } else if (cumStartRep && typeof cumStartRep === 'object' && Object.keys(cumStartRep).length > 0) {\n    cumStartKesh = { prev_end_date: filial.prev_end_date || '', sana: filial.bugun_date || bugunStr, report: cumStartRep, fetched_at: new Date().toISOString() };\n  }\n} catch(e) { cumStartKesh = null; }\nconst cumStartOrders = calcRep(cumStartRep);\nconst cumStartReturns = parseFloat(cumStartRep.total_returns||0);\n\nlet ordersSumma = Math.max(0, cumEndOrders - cumStartOrders);\nlet returnsSumma = Math.max(0, cumEndReturns - cumStartReturns);\nlet savdo_source = 'yopilgan_delta';\n\nlet bajarildi = Math.max(0, ordersSumma - returnsSumma);\nlet bajarildi_source = 'yopilgan_delta';\nif (bajarildi === 0 && isAksessuar) {\n  const sheetsBajarildi = Math.max(0, parseFloat(filial.savdo_fakt) || 0);\n  if (sheetsBajarildi > 0) {\n    bajarildi = sheetsBajarildi;\n    bajarildi_source = 'sheets_fallback';\n  }\n}\n// 2026-10-09 (Asilbek): qo'lda ayirish — filial_bajarildi_ayirish jadvalidan (foiz/qoldi/prognoz shundan)\nconst bajarildiAyirish = parseFloat(filial.ov_bajarildi_ayirish) || 0;\n// 2026-10-13 (Asilbek): qo'lda qo'shish ham — ayirish bilan birga: bajarildi = max(0, savdo − ayirish + qoshish)\nconst bajarildiQoshish = parseFloat(filial.ov_bajarildi_qoshish) || 0;\nif (bajarildiAyirish !== 0 || bajarildiQoshish !== 0) bajarildi = Math.max(0, bajarildi - bajarildiAyirish + bajarildiQoshish);\n\nconst swSavedR = safeFirst('Get SW Saved', {});\nconst swSentR  = safeFirst('Get SW Sent', {});\nconst swReturnedR = safeFirst('Get SW Returned', {});\n\nconst swSavedItems = (swSavedR.results||[]).map(s => Object.assign({}, s, { _st: 'saved' }));\nconst swSentItems  = (swSentR.results||[]).map(s => Object.assign({}, s, { _st: 'sent' }));\nconst swReturnedItems = (swReturnedR.results||[]).map(s => Object.assign({}, s, { _st: 'returned' }));\n\nconst tugallanmaganSavdoSon = swSavedItems.length + swSentItems.length + swReturnedItems.length;\nconst allSW = swSavedItems.concat(swSentItems).concat(swReturnedItems);\nlet tugallanmaganSavdo = 0;\nfor (const sw of allSW) tugallanmaganSavdo += parseFloat(sw.total_price||0);\n\nconst trCreatedN = safeFirst('Get Transfers Created', {});\nconst trOnWayN = safeFirst('Get Transfers On Way', {});\nconst allTransferRaw = (trCreatedN.results||[]).concat(trOnWayN.results||[]);\n\nconst trCanceledN = safeFirst('Get Transfers Canceled', {});\nconst apiWidStr = String(apiWarehouseId);\nconst canceledRaw = (trCanceledN.results||[]).filter(t => {\n  const fromWid = String((t.from_warehouse && t.from_warehouse.id) || '');\n  return fromWid === apiWidStr;\n});\n\nconst brakCreatedN = safeFirst('Get Brak Created', {});\nconst brakOnWayN = safeFirst('Get Brak On Way', {});\nconst brakCanceledN = safeFirst('Get Brak Canceled', {});\nconst brakActiveRaw = (brakCreatedN.results||[]).concat(brakOnWayN.results||[]);\nconst brakCanceledRaw = (brakCanceledN.results||[]);\nconst brakAllRaw = brakActiveRaw.concat(brakCanceledRaw);\n\nlet transferBalance = 0;\nfor (const t of allTransferRaw) {\n  const price = parseFloat(t.document_price || t.total_price || 0);\n  const fromWid = String((t.from_warehouse && t.from_warehouse.id) || '');\n  const toWid = String((t.to_warehouse && t.to_warehouse.id) || '');\n  if (t.status === 'on_way' && toWid === apiWidStr) {\n    transferBalance += price;\n  } else if (t.status === 'created' && fromWid === apiWidStr) {\n    transferBalance -= price;\n  }\n}\n\nconst confirmedRaw = safeFirst('Get Confirmed', {});\nconst sentRawNode = safeFirst('Get Sent', {});\nconst receivedRawNode = safeFirst('Get Received', {});   // 2026-09-29: ochiq holatlar alohida so'raladi (4000 chegarasi)\nconst OPEN_ST = ['created','send','sent','received'];\nconst _seenOrd = {};\nconst allOpenOrders = (confirmedRaw.results||[]).concat(sentRawNode.results||[]).concat(receivedRawNode.results||[]).filter(o => {\n  if(!o || o.id==null) return false;\n  if(_seenOrd[o.id]) return false;\n  _seenOrd[o.id] = true;\n  return OPEN_ST.indexOf(o.status) >= 0;\n});\nconst confirmedOrders = allOpenOrders.map(o => {\n  let isTransfer = false;\n  let fromWarehouseName = '';\n  const orderIdStr = String(o.id);\n  for (const t of allTransferRaw) {\n    const cmt = String(t.comment || '');\n    const re = new RegExp('\\\\b' + orderIdStr + '\\\\b');\n    if (cmt && re.test(cmt)) {\n      const fromWid = t.from_warehouse && t.from_warehouse.id;\n      if (fromWid && fromWid !== (o.warehouse && o.warehouse.id)) {\n        isTransfer = true;\n        fromWarehouseName = (t.from_warehouse && (t.from_warehouse.name_uz || t.from_warehouse.name)) || '';\n        break;\n      }\n    }\n  }\n  return {\n    order_id: o.id, summa: parseFloat(o.total_price||0),\n    sana: o.created_datetime ? o.created_datetime.split('T')[0] : '',\n    created_datetime: o.created_datetime || '',\n    ism: (((o.user && o.user.first_name)||'')+' '+((o.user && o.user.last_name)||'')).trim(),\n    telefon: (o.user && o.user.username) || '',\n    client_id: (o.user && o.user.id) || null,\n    usertype: (o.user && o.user.role) || '',\n    warehouse_id: (o.warehouse && o.warehouse.id) || null,\n    status: o.status || '', is_transfer: isTransfer,\n    from_warehouse_name: fromWarehouseName,\n    // 2026-10-06 (Asilbek): to'lov turi va yetkazish usuli — mini app ochiq buyurtmalarda ko'rsatiladi\n    payment_method: o.payment_method || null,\n    delivery_method: o.delivery_method || null\n  };\n});\n\nconst kunHisob = (dateStr) => {\n  if (!dateStr) return 0;\n  const d = new Date(dateStr.split('T')[0]);\n  const today = new Date(bugunStr);\n  return Math.floor((today - d) / 86400000);\n};\n\nconst mapTransfer = (t) => {\n  const status = t.status;\n  const fromWid = String((t.from_warehouse && t.from_warehouse.id) || '');\n  const toWid = String((t.to_warehouse && t.to_warehouse.id) || '');\n  const masulWid = status === 'created' ? fromWid : toWid;\n  const masulContact = whContacts[masulWid] || {};\n  const createdDate = t.created_datetime ? t.created_datetime.split('T')[0] : '';\n  const trSent = (typeof t.sent_at==='string' && t.sent_at.indexOf('T')>0) ? t.sent_at : (typeof t.send_date==='string' ? t.send_date : '');\n  const sendDate = trSent ? trSent.split('T')[0] : '';\n  const kunOtgan = status === 'created' ? kunHisob(createdDate) : kunHisob(sendDate);\n  let kutilganYetkazish = null;\n  if (status === 'on_way' && trSent && fromWid && toWid) {\n    kutilganYetkazish = calcEta(fromWid, toWid, trSent);\n  }\n  return {\n    id: t.id, status,\n    from_warehouse: (t.from_warehouse && (t.from_warehouse.name_uz || t.from_warehouse.name)) || '',\n    from_warehouse_id: fromWid,\n    to_warehouse: (t.to_warehouse && (t.to_warehouse.name_uz || t.to_warehouse.name)) || '',\n    to_warehouse_id: toWid,\n    document_price: parseFloat(t.document_price||t.total_price||0),\n    executor_name: (((t.executor && t.executor.first_name)||'')+' '+((t.executor && t.executor.last_name)||'')).trim(),\n    masul_ism: masulContact.ism || '',\n    masul_telefon: masulContact.telefon || '',\n    masul_warehouse_name: masulContact.warehouse_name || (status === 'created' ? ((t.from_warehouse && t.from_warehouse.name)||'') : ((t.to_warehouse && t.to_warehouse.name)||'')),\n    masul_warehouse_id: masulWid,\n    created_date: createdDate,\n    created_datetime: t.created_datetime || '',\n    send_date: sendDate,\n    send_datetime: trSent,\n    kun_otgan: kunOtgan,\n    comment: t.comment || '',\n    is_auto: kutilganYetkazish !== null,\n    kutilgan_yetkazish: kutilganYetkazish\n  };\n};\n\nconst allTransfers = allTransferRaw.map(mapTransfer)\n  .concat(canceledRaw.map(mapTransfer))\n  .sort((a, b) => b.kun_otgan - a.kun_otgan);\n\nconst brakTransfers = brakAllRaw.map(mapTransfer)\n  .sort((a, b) => b.kun_otgan - a.kun_otgan);\n\nconst debtorsRaw = safeFirst('Get Debtors', {});\nconst debtors = debtorsRaw.results || [];\nconst summary = debtorsRaw.summary || {};\nlet muddatiUtgan = 0;\nconst allUsers = debtors\n  .filter(d => d.warehouse_id == apiWarehouseId && d.total_debt > 0)\n  .map(d => {\n    const wallet = parseFloat(d.wallet_balance)||0;\n    const total = parseFloat(d.total_debt)||0;\n    const outdated = parseFloat(d.total_outdated_debts||0);\n    if (outdated > 0) muddatiUtgan += Math.max(0, outdated - wallet);\n    return {\n      ism: ((d.first_name||'')+' '+(d.last_name||'')).trim(),\n      telefon: (d.username||'').toString(),\n      summa: total, total_debt: total, otgan_summa: outdated,\n      wallet_balance: wallet, debt_limit: parseFloat(d.debt_limit||0),\n      user_id: d.user_id,\n      usertype: d.role || d.user_type || d.usertype || ''\n    };\n  }).filter(d => d.summa > 0);\n\nlet qarzFakt = Math.abs(parseFloat(summary.total_debt) || 0);\nlet qarz_source = 'aros';\nif (qarzFakt === 0 && isAksessuar) {\n  const sheetsQarz = parseFloat(filial.qarz_fakt) || 0;\n  if (sheetsQarz > 0) {\n    qarzFakt = sheetsQarz;\n    qarz_source = 'sheets_fallback';\n  }\n}\n\nconst oylikPlan = parseFloat(filial.plan) || 0;\nconst oylikQarzLimit = parseFloat(filial.qarz_limit) || 0;\nconst kunlikPlan = oyKunlari > 0 ? oylikPlan / oyKunlari : 0;\nconst kunlikQarzLimit = oyKunlari > 0 ? oylikQarzLimit / oyKunlari : 0;\n\n// ADMIN OVERRIDE (filial_plan_half) — bor bo'lsa shu ustun turadi\nlet yarimPlan, yarimQarzLimit, planSource;\nconst hasOv = filial.has_plan_override === true && parseFloat(filial.ov_plan) > 0;\nif (hasOv) {\n  yarimPlan = Math.round(parseFloat(filial.ov_plan));\n  const ovQL = parseFloat(filial.ov_qarz_limit) || 0;\n  yarimQarzLimit = ovQL > 0 ? Math.round(ovQL) : Math.round(kunlikQarzLimit * yarimKunlari);\n  planSource = 'override';\n} else {\n  yarimPlan = Math.round(kunlikPlan * yarimKunlari);\n  yarimQarzLimit = Math.round(kunlikQarzLimit * yarimKunlari);\n  planSource = 'sheets';\n}\n\nlet foiz, prognoz, prognozFoiz, qoldi;\nconst ISH_BOSHI = 8;\nconst ISH_OXIRI = 20;\nconst ISH_SOATI = ISH_OXIRI - ISH_BOSHI;\n\nconst curHour = nowUZB.getUTCHours();\nconst curMin = nowUZB.getUTCMinutes();\nlet bugunIshSoati = 0;\nif (!bugunDayOff) {\n  if (curHour < ISH_BOSHI) bugunIshSoati = 0;\n  else if (curHour >= ISH_OXIRI) bugunIshSoati = ISH_SOATI;\n  else bugunIshSoati = (curHour - ISH_BOSHI) + (curMin / 60);\n}\n\nconst otganIshSoati = bugunYarimIshKun * ISH_SOATI + bugunIshSoati;\nconst jamiYarimIshSoati = yarimIshKunlari * ISH_SOATI;\nconst ratio = otganIshSoati > 0 ? jamiYarimIshSoati / otganIshSoati : 0;\n\nfoiz = yarimPlan > 0 ? Math.round(bajarildi/yarimPlan*100) : 0;\nprognoz = Math.round(bajarildi * ratio);\nprognozFoiz = yarimPlan > 0 ? Math.round(prognoz/yarimPlan*100) : 0;\nqoldi = yarimPlan-bajarildi > 0 ? yarimPlan-bajarildi : 0;\n\nconst cacheData = {\n  filial: filial.filial, warehouse_id: warehouseId,\n  api_warehouse_id: apiWarehouseId,\n  brak_warehouse_id: brakWarehouseId,\n  profil: profil, is_franchise: isFranchise, skip_aros: skipAros,\n  bajarildi_source, qarz_source, savdo_source, plan_source: planSource,\n  plan: yarimPlan, oylik_plan: oylikPlan,\n  qarz_limit: yarimQarzLimit, oylik_qarz_limit: oylikQarzLimit,\n  hodim_plan: parseFloat(filial.ov_hodim_plan) || 0,\n  fiksa: parseFloat(filial.ov_fiksa) || 0,\n  qarz_fakt: qarzFakt, savdo_fakt: parseFloat(filial.savdo_fakt) || 0,\n  oy: filial.oy, oy_raqami: filial.oy_raqami, yil: filial.yil,\n  oy_yarim: oyYarim, yarim_start_kun: yarimStartKun, yarim_end_kun: yarimEndKun,\n  yarim_kunlari: yarimKunlari, bugun_yarim: bugunYarim,\n  yarim_ish_kunlari: yarimIshKunlari, bugun_yarim_ish_kun: bugunYarimIshKun,\n  metabase_start_date: filial.metabase_start_date, metabase_end_date: filial.metabase_end_date,\n  orders_summa: ordersSumma, returns_summa: returnsSumma,\n  bajarildi_ayirish: bajarildiAyirish,\n  bajarildi_qoshish: bajarildiQoshish,\n  bajarildi, foiz, qoldi, prognoz, prognoz_foiz: prognozFoiz,\n  prognoz_yetishmaydi: yarimPlan-prognoz > 0 ? yarimPlan-prognoz : 0,\n  bugun, oy_kunlari: oyKunlari,\n  ish_kunlari: yarimIshKunlari, day_off_soni: dayOffSoni,\n  bugun_ish_kun: bugunYarimIshKun, bugun_day_off: bugunDayOff,\n  day_offs: dayOffs, ombor_summa_usd: omborSummaUsd,\n  ombor_mahsulot_soni: omborMahsulotSoni,\n  ombor_source: omborSource,\n  ombor_brak_usd: omborBrakUsd,\n  filialda_turgan_pul: filialdaTurganPul, filialda_turgan_kun: filialdaTurganKun,\n  transfer_balance: transferBalance,\n  tugallanmagan_savdo: tugallanmaganSavdo, tugallanmagan_savdo_son: tugallanmaganSavdoSon,\n  swItems: allSW.map(sw => {\n    const swPhone = (sw.phone_number||'').replace(/\\D/g,'');\n    let clientId = null;\n    let userType = '';\n    if (swPhone) {\n      const matched = allUsers.find(u => (u.telefon||'').replace(/\\D/g,'') === swPhone);\n      if (matched) { clientId = matched.user_id; userType = matched.usertype || ''; }\n    }\n    return {\n      id: sw.id, total_price: sw.total_price,\n      sana: sw.sent_at ? sw.sent_at.split('T')[0] : '',\n      created_datetime: sw.sent_at || '',\n      customer: sw.customer || '', phone: sw.phone_number || '',\n      client_id: clientId, usertype: userType,\n      status: sw._st || sw.status || ''\n    };\n  }),\n  confirmedOrders, allUsers, transfers: allTransfers,\n  brak_transfers: brakTransfers,\n  summary: { yigilgan: summary.total_wallet_balance||0, jami_mjoz: allUsers.length, muddati_utgan: muddatiUtgan },\n  cum_start_kesh: cumStartKesh, cum_start_source: cumStartSource,\n  updated_at_str\n};\nreturn [{ json: { \n  warehouse_id: String(warehouseId),\n  oy_yarim: String(oyYarim),\n  data: JSON.stringify(cacheData)\n} }];"
+   },
+   "id": "92dc6c90-d428-4017-891d-fd6385562da6",
+   "name": "Build Cache",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1104,
+    304
+   ]
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "INSERT INTO cache_filial (warehouse_id, oy_yarim, data, updated_at)\nVALUES ($1::int, $2::int, $3::jsonb, NOW())\nON CONFLICT (warehouse_id, oy_yarim) DO UPDATE \nSET data = EXCLUDED.data, updated_at = NOW()",
+    "options": {
+     "queryReplacement": "={{ [parseInt($json.warehouse_id), parseInt($json.oy_yarim), $json.data] }}"
+    }
+   },
+   "id": "e5953c29-829e-4e57-99cd-e617f5989c2d",
+   "name": "Save to Postgres",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    1344,
+    304
+   ],
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "options": {}
+   },
+   "id": "309e6064-27de-42a0-9df9-08a2ad406691",
+   "name": "Loop Over Filials",
+   "type": "n8n-nodes-base.splitInBatches",
+   "typeVersion": 3,
+   "position": [
+    240,
+    304
+   ]
+  },
+  {
+   "parameters": {
+    "url": "=https://api.aros.uz/api/admin/orders/?page=1&page_size=4000&status=received&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{new Date(new Date().getTime()+5*60*60*1000).getUTCFullYear()}}-01-01&created_datetime_before={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}",
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpBasicAuth",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     }
+    }
+   },
+   "id": "309270e2-a9d3-439b-bbab-1bcc275ee8db",
+   "name": "Get Received",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.4,
+   "position": [
+    844,
+    800
+   ],
+   "onError": "continueRegularOutput",
+   "credentials": {
+    "httpBasicAuth": {
+     "id": "zFZL0zZa75Zbsk7X",
+     "name": "AROS Basic Auth"
+    }
+   }
+  },
+  {
+   "parameters": {
+    "operation": "executeQuery",
+    "query": "-- 2026-12-11: Cum Start (cachier-report 01.01 -> prev_end_date) keshi; Build Cache data->'cum_start_kesh' ga yozadi\nSELECT warehouse_id::text AS warehouse_id, oy_yarim::int AS oy_yarim, data->'cum_start_kesh' AS kesh\nFROM cache_filial\nWHERE data->'cum_start_kesh' IS NOT NULL",
+    "options": {}
+   },
+   "id": "a1c1e5a0-2026-1211-0001-cumstartkesh",
+   "name": "Get Cum Start Kesh PG",
+   "type": "n8n-nodes-base.postgres",
+   "typeVersion": 2.6,
+   "position": [
+    0,
+    800
+   ],
+   "executeOnce": true,
+   "alwaysOutputData": true,
+   "credentials": {
+    "postgres": {
+     "id": "bZEwbbMl5oCNOEwQ",
+     "name": "Postgres account 3"
+    }
+   }
+  },
+  {
+   "id": "a1c1e5a0-2026-1211-0002-cumstartif",
+   "name": "Cum Start keshdami?",
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 2.2,
+   "position": [
+    400,
+    96
+   ],
+   "parameters": {
+    "conditions": {
+     "options": {
+      "caseSensitive": true,
+      "leftValue": "",
+      "typeValidation": "strict",
+      "version": 2
+     },
+     "conditions": [
+      {
+       "id": "c-cum-kesh-1",
+       "leftValue": "={{ $('Loop Over Filials').item.json.cum_start_kesh_ok === true }}",
+       "rightValue": "",
+       "operator": {
+        "type": "boolean",
+        "operation": "true",
+        "singleValue": true
+       }
+      }
+     ],
+     "combinator": "and"
+    },
+    "options": {}
+   }
+  },
+  {
+   "id": "a1c1e5a0-2026-1211-0003-cumstartcode",
+   "name": "Cum Start Kesh",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    400,
+    224
+   ],
+   "parameters": {
+    "jsCode": "// 2026-12-11: Cum Start keshdan — Get Cum Start (HTTP) bilan bir xil shakl: { results: [ { report } ] }\nlet f = null;\ntry { f = $('Loop Over Filials').item.json; } catch(e) { f = $('Loop Over Filials').first().json; }\nconst k = (f && f.cum_start_kesh) || {};\nreturn [{ json: { results: [ { report: k.report || {} } ], _kesh: true, _kesh_sana: k.sana || '', _kesh_prev_end: k.prev_end_date || '' } }];"
+   }
+  },
+  {
+   "id": "a1c1e5a0-2026-1211-0004-cumstartnoop",
+   "name": "Cum Start",
+   "type": "n8n-nodes-base.noOp",
+   "typeVersion": 1,
+   "position": [
+    512,
+    160
+   ],
+   "parameters": {}
+  }
+ ],
+ "activeVersion": {
+  "nodes": [
+   {
+    "parameters": {
+     "rule": {
+      "interval": [
+       {
+        "field": "cronExpression",
+        "expression": "0 0,7-23 * * *"
+       }
+      ]
+     }
+    },
+    "id": "8867734b-f095-4aca-8a99-188903bb24bb",
+    "name": "Every 1 Hour",
+    "type": "n8n-nodes-base.scheduleTrigger",
+    "typeVersion": 1.3,
+    "position": [
+     -240,
+     0
+    ]
+   },
+   {
+    "parameters": {
+     "authentication": "serviceAccount",
+     "documentId": {
+      "__rl": true,
+      "value": "1C8jSEz38dQDn7uepyffJTfH-m2-zQRf1jlcW2e_t7pA",
+      "mode": "list"
+     },
+     "sheetName": {
+      "__rl": true,
+      "value": 720663752,
+      "mode": "list"
+     },
+     "options": {}
+    },
+    "id": "a23ed8ac-2fb5-4ccc-974c-ea1edbda67d8",
+    "name": "Get All Plans",
+    "type": "n8n-nodes-base.googleSheets",
+    "typeVersion": 4.7,
+    "position": [
+     0,
+     0
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "SELECT DISTINCT warehouse_id, warehouse_name FROM warehouse_contacts",
+     "options": {}
+    },
+    "id": "bfe37357-db78-458b-b560-1ff9bad7b732",
+    "name": "Get All Warehouses",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     0,
+     160
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "-- 2026-10-09: filial_bajarildi_ayirish FULL JOIN (override yo'q filial uchun ham ayirish keladi)\nWITH f AS (\n  SELECT warehouse_id::text AS warehouse_id, oy_yarim::int AS oy_yarim, plan, qarz_limit, hodim_plan, fiksa\n  FROM filial_plan_half\n  WHERE yil = EXTRACT(YEAR FROM (NOW() + INTERVAL '5 hours'))::int\n    AND oy = EXTRACT(MONTH FROM (NOW() + INTERVAL '5 hours'))::int\n), a AS (\n  SELECT warehouse_id::text AS warehouse_id, oy_yarim::int AS oy_yarim, SUM(summa) AS summa, SUM(COALESCE(qoshish, 0)) AS qoshish\n  FROM filial_bajarildi_ayirish\n  WHERE yil = EXTRACT(YEAR FROM (NOW() + INTERVAL '5 hours'))::int\n    AND oy = EXTRACT(MONTH FROM (NOW() + INTERVAL '5 hours'))::int\n  GROUP BY warehouse_id, oy_yarim\n)\nSELECT COALESCE(f.warehouse_id, a.warehouse_id) AS warehouse_id,\n       COALESCE(f.oy_yarim, a.oy_yarim) AS oy_yarim,\n       f.plan, f.qarz_limit, f.hodim_plan, f.fiksa,\n       COALESCE(a.summa, 0) AS bajarildi_ayirish,\n       COALESCE(a.qoshish, 0) AS bajarildi_qoshish\nFROM f FULL OUTER JOIN a ON a.warehouse_id = f.warehouse_id AND a.oy_yarim = f.oy_yarim",
+     "options": {}
+    },
+    "id": "17e85f3e-dec9-4499-aa93-4e580f137be2",
+    "name": "Get Filial Plan Half PG",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     0,
+     224
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "SELECT \n  warehouse_id::text AS warehouse_id,\n  MAX((data->>'ombor_summa_usd')::numeric) AS ombor_usd,\n  MAX((data->>'ombor_mahsulot_soni')::numeric) AS ombor_soni\nFROM (\n  SELECT warehouse_id, data FROM cache_filial WHERE (data->>'ombor_summa_usd')::numeric > 0\n  UNION ALL\n  SELECT warehouse_id, data FROM cache_filial_history WHERE (data->>'ombor_summa_usd')::numeric > 0\n) t\nGROUP BY warehouse_id",
+     "options": {}
+    },
+    "id": "be17b06f-53fc-45f7-8215-05b966b02a0c",
+    "name": "Get Last Ombor PG",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     0,
+     288
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "SELECT \n  warehouse_id::text AS warehouse_id,\n  (data->>'orders_summa')::numeric AS tushum,\n  (data->>'returns_summa')::numeric AS qaytarilgan,\n  (data->>'bajarildi')::numeric AS bajarildi\nFROM cache_filial_history\nWHERE yil = EXTRACT(YEAR FROM (NOW() + INTERVAL '5 hours'))::int\n  AND oy = EXTRACT(MONTH FROM (NOW() + INTERVAL '5 hours'))::int\n  AND oy_yarim = 1",
+     "options": {}
+    },
+    "id": "5aac6689-ec9d-4750-9218-e633db7a307a",
+    "name": "Get Y1 Archive PG",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     0,
+     352
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "authentication": "serviceAccount",
+     "documentId": {
+      "__rl": true,
+      "value": "1C8jSEz38dQDn7uepyffJTfH-m2-zQRf1jlcW2e_t7pA",
+      "mode": "list"
+     },
+     "sheetName": {
+      "__rl": true,
+      "value": "DayOff",
+      "mode": "name"
+     },
+     "options": {}
+    },
+    "id": "e2d05875-5837-4dcd-ab81-b5e952e97a30",
+    "name": "Get All DayOffs",
+    "type": "n8n-nodes-base.googleSheets",
+    "typeVersion": 4.7,
+    "position": [
+     0,
+     448
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "SELECT fd.cachier_warehouse AS warehouse_id, COALESCE(SUM(CASE WHEN fd.status = 'closed' THEN fd.plan_to_cachier ELSE 0 END), 0) AS turgan_pul, COUNT(CASE WHEN fd.status = 'closed' THEN 1 END) AS turgan_kun FROM filial_documents fd JOIN cachiers c ON c.id = fd.cachier_id AND c.is_kassa = FALSE WHERE fd.current_holder_id = fd.cachier_id GROUP BY fd.cachier_warehouse",
+     "options": {}
+    },
+    "id": "246a937c-8ef5-49fc-a693-3a9df19a89d6",
+    "name": "Get Filial Kassa PG",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     0,
+     608
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "SELECT src_wid, dst_wid, delivery_times FROM warehouse_sla_outbound WHERE jsonb_array_length(delivery_times) > 0",
+     "options": {}
+    },
+    "id": "82e7c955-6982-4f0a-a262-25b02d7ddc69",
+    "name": "Get SLA Map PG",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     0,
+     704
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "jsCode": "// BI-MONTHLY MANTIQ + YOPILGAN SANA\nconst nowUTC = new Date();\nconst nowUZB = new Date(nowUTC.getTime() + 5*60*60*1000);\nconst queryOy = nowUZB.getUTCMonth() + 1;\nconst queryYil = nowUZB.getUTCFullYear();\nconst bugun = nowUZB.getUTCDate();\nconst oyOxiri = new Date(nowUZB.getUTCFullYear(), nowUZB.getUTCMonth()+1, 0);\nconst oyKunlari = oyOxiri.getUTCDate();\n\nconst oyYarim = bugun <= 15 ? 1 : 2;\nconst yarimStartKun = oyYarim === 1 ? 1 : 16;\nconst yarimEndKun = oyYarim === 1 ? 15 : oyKunlari;\nconst yarimKunlari = yarimEndKun - yarimStartKun + 1;\n\nconst mm = ('0' + queryOy).slice(-2);\nconst yarimStartDate = queryYil + '-' + mm + '-' + ('0' + yarimStartKun).slice(-2);\nconst effEnd = Math.min(bugun, yarimEndKun);\nconst yarimEndDate = queryYil + '-' + mm + '-' + ('0' + effEnd).slice(-2);\n\nconst oyStartDate = queryYil + '-' + mm + '-01';\n\nconst yilStartDate = queryYil + '-01-01';\nconst bugunDate = nowUZB.toISOString().split('T')[0];\n\nconst cumStartDate = queryYil + '-01-01';\nlet prevEndDate;\nif (oyYarim === 1) {\n  if (queryOy === 1) {\n    prevEndDate = (queryYil-1) + '-12-31';\n  } else {\n    const prevOyOxiri = new Date(Date.UTC(queryYil, queryOy-1, 0)).getUTCDate();\n    prevEndDate = queryYil + '-' + ('0'+(queryOy-1)).slice(-2) + '-' + ('0'+prevOyOxiri).slice(-2);\n  }\n} else {\n  prevEndDate = queryYil + '-' + mm + '-15';\n}\n\nconst metabaseEndDate = nowUZB.toISOString().split('T')[0];\nconst metabase30DaysAgo = new Date(nowUZB.getTime() - 30*24*60*60*1000);\nconst metabaseStartDate = metabase30DaysAgo.toISOString().split('T')[0];\n\nconst allPlans = $('Get All Plans').all();\nconst seen = {};\nconst filiallar = [];\n\nconst AKSESSUAR_MAP = { '100': '71', '102': '91', '103': '73', '104': '75' };\nconst BRAK_OVERRIDE = { '4': '8', '1': '7' };\nconst getBrakWid = (wid) => BRAK_OVERRIDE[String(wid)] || String(parseInt(wid) + 1);\n\nconst FRANCHISE_MAP = {\n  '65': \"Aviasozlar Bozori\",\n  '67': \"Farhod bozori\",\n  '69': \"Nukus Markaziy bozori\",\n  '77': \"Buxoro Kitoblar Olami\",\n  '79': \"Chorsu Bozori\",\n  '81': \"Kattaqorgon Eski shahar\",\n  '83': \"Buyuk Ipak Yoli metro\",\n  '25': \"Nukus\"\n};\nconst FRANCHISE_PLAN = 100000000;\n\nconst parseNum = (v) => {\n  if (v === null || v === undefined || v === '') return 0;\n  return parseFloat(String(v).replace(/\\s/g,'').replace(/,/g,'')) || 0;\n};\n\n// admin.html override map: warehouse_id-oy_yarim\nconst planOvMap = {};\ntry {\n  const ovRows = $('Get Filial Plan Half PG').all().map(r => r.json);\n  for (const o of ovRows) {\n    if (!o || o.warehouse_id == null) continue;\n    planOvMap[String(o.warehouse_id) + '-' + String(o.oy_yarim)] = o;\n  }\n} catch(e) {}\n\nlet allDayOffsRaw = [];\ntry { allDayOffsRaw = $('Get All DayOffs').all(); } catch(e) {}\nconst globalDayOffs = [];\nconst widDayOffs = {};\nfor (const r of allDayOffsRaw) {\n  const d = r.json;\n  const sana = String(d.sana || '').trim();\n  if (!sana) continue;\n  const parts = sana.split('-');\n  if (parts.length !== 3) continue;\n  const dYil = parseInt(parts[0]);\n  const dOy = parseInt(parts[1]);\n  const dKun = parseInt(parts[2]);\n  if (dYil !== queryYil || dOy !== queryOy) continue;\n  const dWid = String(parseInt(d.warehouse_id) || 0);\n  const reason = String(d.reason || '').trim().toLowerCase() || 'bayram';\n  const entry = { sana, kun: dKun, reason, warehouse_id: parseInt(dWid) };\n  if (dWid === '0') {\n    globalDayOffs.push(entry);\n  } else {\n    if (!widDayOffs[dWid]) widDayOffs[dWid] = [];\n    widDayOffs[dWid].push(entry);\n  }\n}\n\nconst getDayOffsForFilial = (wid) => {\n  const local = widDayOffs[wid] || [];\n  const all = globalDayOffs.concat(local);\n  const seenKun = {};\n  const uniq = [];\n  for (const e of all) {\n    if (seenKun[e.kun]) continue;\n    seenKun[e.kun] = true;\n    uniq.push(e);\n  }\n  return uniq.sort((a,b) => a.kun - b.kun);\n};\n\nconst attachOverride = (obj) => {\n  const ov = planOvMap[String(obj.warehouse_id) + '-' + String(oyYarim)];\n  if (ov) {\n    obj.ov_plan = parseNum(ov.plan);\n    obj.ov_qarz_limit = parseNum(ov.qarz_limit);\n    obj.ov_hodim_plan = parseNum(ov.hodim_plan);\n    obj.ov_fiksa = parseNum(ov.fiksa);\n    obj.has_plan_override = obj.ov_plan > 0;\n    obj.ov_bajarildi_ayirish = parseNum(ov.bajarildi_ayirish);\n    obj.ov_bajarildi_qoshish = parseNum(ov.bajarildi_qoshish);\n  } else {\n    obj.ov_plan = 0; obj.ov_qarz_limit = 0; obj.ov_hodim_plan = 0; obj.ov_fiksa = 0;\n    obj.ov_bajarildi_ayirish = 0;\n    obj.ov_bajarildi_qoshish = 0;\n    obj.has_plan_override = false;\n  }\n  return obj;\n};\n\nfor (const item of allPlans) {\n  const p = item.json;\n  const wid = String(p.warehouse_id || '');\n  if (!wid || seen[wid]) continue;\n  const pOy = parseInt(p['Oy raqami'] || 0);\n  const pYil = parseInt(p['Yil'] || p['col_1'] || 0);\n  if (pOy !== queryOy || pYil !== queryYil) continue;\n  const profil = String(p.profil || p.Profil || 'Zapchast').trim();\n\n  let apiWid = wid;\n  if (profil === 'Aksessuar') {\n    apiWid = AKSESSUAR_MAP[wid] || wid;\n  }\n  const skipAros = false;\n\n  seen[wid] = true;\n  filiallar.push(attachOverride({\n    warehouse_id: wid, api_warehouse_id: apiWid, skip_aros: skipAros,\n    brak_warehouse_id: getBrakWid(apiWid),\n    filial: p.Filial || p.filial || '',\n    plan: parseNum(p.Plan), oy: p.Oy || '',\n    oy_raqami: queryOy, yil: queryYil, profil: profil,\n    qarz_limit: parseNum(p.Qarz_limit || p.qarz_limit),\n    savdo_fakt: parseNum(p.Savdo_Fakt || p.savdo_fakt),\n    qarz_fakt: parseNum(p.Qarz_fakt || p.qarz_fakt),\n    is_franchise: false, day_offs: getDayOffsForFilial(wid),\n    oy_yarim: oyYarim, yarim_start_kun: yarimStartKun, yarim_end_kun: yarimEndKun,\n    yarim_kunlari: yarimKunlari, yarim_start_date: yarimStartDate,\n    yarim_end_date: yarimEndDate, oy_start_date: oyStartDate, oy_kunlari: oyKunlari,\n    yil_start_date: yilStartDate, bugun_date: bugunDate,\n    cum_start_date: cumStartDate, prev_end_date: prevEndDate,\n    metabase_start_date: metabaseStartDate, metabase_end_date: metabaseEndDate\n  }));\n}\n\nconst OY_NAMES = ['Yanvar','Fevral','Mart','Aprel','May','Iyun','Iyul','Avgust','Sentabr','Oktabr','Noyabr','Dekabr'];\nconst allWarehouses = $('Get All Warehouses').all().map(r => r.json);\nfor (const fwid of Object.keys(FRANCHISE_MAP)) {\n  const wid = String(fwid);\n  if (!wid || seen[wid]) continue;\n  seen[wid] = true;\n  let frName = String(FRANCHISE_MAP[wid] || '').trim();\n  if (!frName) {\n    const wInfo = allWarehouses.find(w => String(w.warehouse_id) === wid);\n    frName = (wInfo && wInfo.warehouse_name) ? wInfo.warehouse_name : ('Franshiza ' + wid);\n  }\n  filiallar.push(attachOverride({\n    warehouse_id: wid, api_warehouse_id: wid, skip_aros: false,\n    brak_warehouse_id: getBrakWid(wid),\n    filial: frName, plan: FRANCHISE_PLAN, oy: OY_NAMES[queryOy-1],\n    oy_raqami: queryOy, yil: queryYil, profil: 'Franshiza',\n    qarz_limit: 0, savdo_fakt: 0, qarz_fakt: 0, is_franchise: true,\n    day_offs: getDayOffsForFilial(wid),\n    oy_yarim: oyYarim, yarim_start_kun: yarimStartKun, yarim_end_kun: yarimEndKun,\n    yarim_kunlari: yarimKunlari, yarim_start_date: yarimStartDate,\n    yarim_end_date: yarimEndDate, oy_start_date: oyStartDate, oy_kunlari: oyKunlari,\n    yil_start_date: yilStartDate, bugun_date: bugunDate,\n    cum_start_date: cumStartDate, prev_end_date: prevEndDate,\n    metabase_start_date: metabaseStartDate, metabase_end_date: metabaseEndDate\n  }));\n}\n\nreturn filiallar.map(f => ({ json: f }));"
+    },
+    "id": "e45abdd7-d4e4-469d-9cdb-2d5581af972d",
+    "name": "Prepare Filials",
+    "type": "n8n-nodes-base.code",
+    "typeVersion": 2,
+    "position": [
+     240,
+     0
+    ]
+   },
+   {
+    "parameters": {},
+    "id": "34f50611-c54f-4187-b270-3d68077c45da",
+    "name": "Done",
+    "type": "n8n-nodes-base.noOp",
+    "typeVersion": 1,
+    "position": [
+     832,
+     112
+    ]
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v3/report/debtors-list/?page=1&page_size=5000&report_date={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "71987b49-5beb-4f88-b6bb-d07c1b4368a3",
+    "name": "Get Debtors",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     -384
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=5000&ordering=-id&status=created&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "e7fe45ea-f7c5-4e91-bf85-6785567fecd2",
+    "name": "Get Transfers Created",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     -240
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=4000&ordering=-id&status=on_way&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "f8c36a24-f6ee-46c4-8e0a-3a12cb1b79dd",
+    "name": "Get Transfers On Way",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     -112
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=4000&ordering=-id&status=returned&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "49284790-4df6-468b-9921-2a41aeffb2ef",
+    "name": "Get Transfers Canceled",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     16
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=2000&ordering=-id&status=created&warehouse={{$('Loop Over Filials').item.json.brak_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "82ec420d-4c45-476a-a28c-ec477e89bb50",
+    "name": "Get Brak Created",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     400,
+     -224
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=1000&ordering=-id&status=on_way&warehouse={{$('Loop Over Filials').item.json.brak_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "b6b60f5a-e666-407f-a72e-2f33fbb19d1d",
+    "name": "Get Brak On Way",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     400,
+     -96
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v2/transfers?page=1&page_size=1000&ordering=-id&status=returned&warehouse={{$('Loop Over Filials').item.json.brak_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "83c69d4e-ee82-463b-b395-0c21f8c6fff2",
+    "name": "Get Brak Canceled",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     400,
+     32
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/billing/cachier-report/?start_date={{$('Loop Over Filials').item.json.cum_start_date}}&end_date={{$('Loop Over Filials').item.json.bugun_date}}&warehouse_id={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "c685de69-58f6-43a6-8954-c839818ecf7c",
+    "name": "Get Cum End",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     160
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/billing/cachier-report/?start_date={{$('Loop Over Filials').item.json.cum_start_date}}&end_date={{$('Loop Over Filials').item.json.prev_end_date}}&warehouse_id={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "7711219a-e55a-46a6-a0bb-8b72bae5b2ed",
+    "name": "Get Cum Start",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     400,
+     160
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/sales-window/?page=1&page_size=4000&status=saved&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{$('Loop Over Filials').item.json.yarim_start_date}}&created_datetime_before={{$('Loop Over Filials').item.json.yarim_end_date}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "4fba3bb1-6c9f-404d-a746-24bcd1f05ede",
+    "name": "Get SW Saved",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     288
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/sales-window/?page=1&page_size=4000&status=sent&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{$('Loop Over Filials').item.json.yarim_start_date}}&created_datetime_before={{$('Loop Over Filials').item.json.yarim_end_date}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "0da2cde6-4b10-4600-b02e-8f4e452c1cfa",
+    "name": "Get SW Sent",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     416
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/sales-window/?page=1&page_size=4000&status=returned&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{$('Loop Over Filials').item.json.yil_start_date}}&created_datetime_before={{$('Loop Over Filials').item.json.bugun_date}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "9c679cd6-eea3-4527-a3eb-58c74906e6a1",
+    "name": "Get SW Returned",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     544
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/orders/?page=1&page_size=4000&ordering=-id&status=created&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{new Date(new Date().getTime()+5*60*60*1000).getUTCFullYear()}}-01-01&created_datetime_before={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "09c843fa-c477-44e1-8bcd-b32daebc672d",
+    "name": "Get Confirmed",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     672
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/orders/?page=1&page_size=4000&status=send&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{new Date(new Date().getTime()+5*60*60*1000).getUTCFullYear()}}-01-01&created_datetime_before={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "19cb624a-ec85-45bd-8231-6493d96d8b92",
+    "name": "Get Sent",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     800
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/v2/report/profit-summary/?start_date={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}&end_date={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      },
+      "timeout": 90000
+     }
+    },
+    "id": "7d9c9555-ba35-4b3a-8435-f9efbf98c65b",
+    "name": "Get Stock API",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     624,
+     928
+    ],
+    "onError": "continueRegularOutput"
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "SELECT warehouse_id, warehouse_name, ism, telefon FROM warehouse_contacts",
+     "options": {}
+    },
+    "id": "790673e5-3e8f-44fb-95fa-71c7b22436f6",
+    "name": "Get Warehouse Contacts PG",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     864,
+     800
+    ],
+    "executeOnce": true,
+    "alwaysOutputData": true
+   },
+   {
+    "parameters": {
+     "jsCode": "\nlet filial = null;\ntry {\n  filial = $('Loop Over Filials').item.json;\n} catch(e) {\n  try { filial = $('Loop Over Filials').first().json; } catch(e2) { filial = $json; }\n}\nif (!filial || !filial.warehouse_id) {\n  throw new Error('Filial mavjud emas');\n}\n\nconst warehouseId = parseInt(filial.warehouse_id || 0);\nconst apiWarehouseId = parseInt(filial.api_warehouse_id || warehouseId);\nconst brakWarehouseId = parseInt(filial.brak_warehouse_id || (apiWarehouseId + 1));\nconst profil = filial.profil || 'Zapchast';\nconst isFranchise = filial.is_franchise === true || profil === 'Franshiza';\nconst isAksessuar = profil === 'Aksessuar';\nconst skipAros = filial.skip_aros === true;\nconst dayOffs = filial.day_offs || [];\n\nconst oyYarim = parseInt(filial.oy_yarim) || 1;\nconst yarimStartKun = parseInt(filial.yarim_start_kun) || 1;\nconst yarimEndKun = parseInt(filial.yarim_end_kun) || 15;\nconst yarimKunlari = parseInt(filial.yarim_kunlari) || 15;\nconst oyKunlari = parseInt(filial.oy_kunlari) || 31;\n\nconst nowUTC = new Date();\nconst nowUZB = new Date(nowUTC.getTime() + 5*60*60*1000);\nconst bugunStr = nowUZB.toISOString().split('T')[0];\nconst bugun = nowUZB.getUTCDate();\nconst hh = ('0'+nowUZB.getUTCHours()).slice(-2);\nconst mm = ('0'+nowUZB.getUTCMinutes()).slice(-2);\nconst updated_at_str = hh + ':' + mm;\n\nconst bugunYarim = Math.max(1, Math.min(bugun - yarimStartKun + 1, yarimKunlari));\n\nconst dayOffKunSet = new Set(dayOffs.map(d => d.kun));\nconst dayOffSoni = dayOffKunSet.size;\n\nlet yarimIshKunlari = 0;\nfor (let d = yarimStartKun; d <= yarimEndKun; d++) {\n  if (!dayOffKunSet.has(d)) yarimIshKunlari++;\n}\nyarimIshKunlari = Math.max(1, yarimIshKunlari);\n\nlet bugunYarimIshKun = 0;\nfor (let d = yarimStartKun; d < bugun; d++) {\n  if (d > yarimEndKun) break;\n  if (!dayOffKunSet.has(d)) bugunYarimIshKun++;\n}\n\nconst bugunDayOff = dayOffKunSet.has(bugun);\n\nconst safeFirst = (nodeName, fallback) => {\n  try {\n    const r = $(nodeName).first();\n    return r && r.json ? r.json : fallback;\n  } catch(e) { return fallback; }\n};\n\nlet filialdaTurganPul = 0;\nlet filialdaTurganKun = 0;\ntry {\n  const fkRows = $('Get Filial Kassa PG').all();\n  for (const r of fkRows) {\n    if (String(r.json.warehouse_id) === String(apiWarehouseId)) {\n      filialdaTurganPul = parseFloat(r.json.turgan_pul) || 0;\n      filialdaTurganKun = parseInt(r.json.turgan_kun) || 0;\n      break;\n    }\n  }\n} catch(e) {}\n\nlet omborSummaUsd = 0;\nlet omborMahsulotSoni = 0;\nlet omborBrakUsd = 0;\nlet omborSource = 'profit_api';\nlet apiOk = false;\n// 2026-11-07: Metabase stock kartasi ishlamay qolgan edi (fallback_cache = tarixiy MAX, eskirgan).\n// Manba endi Aros profit-summary API: total_stock_value (USD, joriy qoldiq) — Pravodka Aylanma Snapshot bilan bir xil.\ntry {\n  const st = safeFirst('Get Stock API', {});\n  if (st && st.total_stock_value !== undefined && st.total_stock_value !== null) {\n    apiOk = true;\n    omborSummaUsd = Math.round((parseFloat(st.total_stock_value) || 0) * 100) / 100;\n    omborBrakUsd = Math.round((parseFloat(st.total_broken_value) || 0) * 100) / 100;\n  }\n} catch(e) { apiOk = false; }\ntry {\n  const omborRows = $('Get Last Ombor PG').all();\n  for (const r of omborRows) {\n    if (String(r.json.warehouse_id) === String(warehouseId)) {\n      const fbUsd = parseFloat(r.json.ombor_usd) || 0;\n      const fbSoni = parseInt(r.json.ombor_soni) || 0;\n      omborMahsulotSoni = fbSoni;               // API mahsulot sonini bermaydi — oxirgi keshdan\n      if (!apiOk && fbUsd > 0) { omborSummaUsd = fbUsd; omborSource = 'fallback_cache'; }\n      break;\n    }\n  }\n} catch(e) {}\n\nconst whContacts = {};\ntry {\n  const wc = $('Get Warehouse Contacts PG').all();\n  for (const r of wc) {\n    whContacts[String(r.json.warehouse_id)] = {\n      ism: r.json.ism || '', telefon: r.json.telefon || '',\n      warehouse_name: r.json.warehouse_name || ''\n    };\n  }\n} catch(e) {}\n\nconst slaMap = {};\ntry {\n  const slaRows = $('Get SLA Map PG').all();\n  for (const r of slaRows) {\n    const key = String(r.json.src_wid) + '-' + String(r.json.dst_wid);\n    let dt = r.json.delivery_times;\n    if (typeof dt === 'string') { try { dt = JSON.parse(dt); } catch(e) { dt = []; } }\n    slaMap[key] = dt || [];\n  }\n} catch(e) {}\n\nconst calcEta = (srcWid, dstWid, sentAtIso) => {\n  if (!sentAtIso || !srcWid || !dstWid) return null;\n  // Avval to'g'ri yo'nalish (src->dst), topilmasa teskari (dst->src) fallback\n  let intervals = slaMap[String(srcWid) + '-' + String(dstWid)];\n  if (!intervals || intervals.length === 0) intervals = slaMap[String(dstWid) + '-' + String(srcWid)];\n  if (!intervals || intervals.length === 0) return null;\n  const m = sentAtIso.match(/^(\\d{4})-(\\d{2})-(\\d{2})T(\\d{2}):(\\d{2}):(\\d{2})/);\n  if (!m) return null;\n  const sYil = parseInt(m[1]);\n  const sOy = parseInt(m[2]);\n  const sKun = parseInt(m[3]);\n  const sH = parseInt(m[4]);\n  const sM = parseInt(m[5]);\n  const sS = parseInt(m[6]);\n  const sentMinOfDay = sH*60 + sM;\n  let pick = null;\n  for (const iv of intervals) {\n    const st = String(iv.start_time||'00:00:00').split(':');\n    const et = String(iv.end_time||'23:59:59').split(':');\n    const stMin = parseInt(st[0])*60 + parseInt(st[1]);\n    const etMin = parseInt(et[0])*60 + parseInt(et[1]);\n    if (sentMinOfDay >= stMin && sentMinOfDay <= etMin) { pick = iv; break; }\n  }\n  if (!pick) pick = intervals[0];\n  const baseUTC0 = new Date(Date.UTC(sYil, sOy-1, sKun, sH, sM, sS));\n  const delivMin = (pick.delivery_minute != null && pick.delivery_minute !== '') ? parseInt(pick.delivery_minute) : null;\n  if (delivMin != null && !isNaN(delivMin)) {\n    const tU = new Date(baseUTC0.getTime() + delivMin*60000);\n    return tU.getUTCFullYear()+'-'+('0'+(tU.getUTCMonth()+1)).slice(-2)+'-'+('0'+tU.getUTCDate()).slice(-2)+'T'+('0'+tU.getUTCHours()).slice(-2)+':'+('0'+tU.getUTCMinutes()).slice(-2)+':00+05:00';\n  }\n  const daysAfter = parseInt(pick.days_after) || 0;\n  const delivAt = String(pick.deliver_at || '00:00:00').split(':');\n  const dH = parseInt(delivAt[0]) || 0;\n  const dM = parseInt(delivAt[1]) || 0;\n  const baseUTC = new Date(Date.UTC(sYil, sOy-1, sKun, sH, sM, sS));\n  const targetUTC = new Date(baseUTC.getTime() + daysAfter*86400000);\n  const targetYil = targetUTC.getUTCFullYear();\n  const targetOy = ('0'+(targetUTC.getUTCMonth()+1)).slice(-2);\n  const targetKun = ('0'+targetUTC.getUTCDate()).slice(-2);\n  const targetH = ('0'+dH).slice(-2);\n  const targetM = ('0'+dM).slice(-2);\n  return targetYil + '-' + targetOy + '-' + targetKun + 'T' + targetH + ':' + targetM + ':00+05:00';\n};\n\nconst cumEndRaw = safeFirst('Get Cum End', {});\nconst cumStartRaw = safeFirst('Get Cum Start', {});\nlet cumEndRep = {};\nlet cumStartRep = {};\nif (cumEndRaw && cumEndRaw.results && cumEndRaw.results.length > 0) cumEndRep = cumEndRaw.results[0].report || {};\nif (cumStartRaw && cumStartRaw.results && cumStartRaw.results.length > 0) cumStartRep = cumStartRaw.results[0].report || {};\n\nconst calcRep = (r) => parseFloat(r.completed_cash||0) + parseFloat(r.completed_cashback||0) + parseFloat(r.completed_wallet||0) + parseFloat(r.pending_wallet||0);\nconst cumEndOrders = calcRep(cumEndRep);\nconst cumEndReturns = parseFloat(cumEndRep.total_returns||0);\nconst cumStartOrders = calcRep(cumStartRep);\nconst cumStartReturns = parseFloat(cumStartRep.total_returns||0);\n\nlet ordersSumma = Math.max(0, cumEndOrders - cumStartOrders);\nlet returnsSumma = Math.max(0, cumEndReturns - cumStartReturns);\nlet savdo_source = 'yopilgan_delta';\n\nlet bajarildi = Math.max(0, ordersSumma - returnsSumma);\nlet bajarildi_source = 'yopilgan_delta';\nif (bajarildi === 0 && isAksessuar) {\n  const sheetsBajarildi = Math.max(0, parseFloat(filial.savdo_fakt) || 0);\n  if (sheetsBajarildi > 0) {\n    bajarildi = sheetsBajarildi;\n    bajarildi_source = 'sheets_fallback';\n  }\n}\n// 2026-10-09 (Asilbek): qo'lda ayirish — filial_bajarildi_ayirish jadvalidan (foiz/qoldi/prognoz shundan)\nconst bajarildiAyirish = parseFloat(filial.ov_bajarildi_ayirish) || 0;\n// 2026-10-13 (Asilbek): qo'lda qo'shish ham — ayirish bilan birga: bajarildi = max(0, savdo − ayirish + qoshish)\nconst bajarildiQoshish = parseFloat(filial.ov_bajarildi_qoshish) || 0;\nif (bajarildiAyirish !== 0 || bajarildiQoshish !== 0) bajarildi = Math.max(0, bajarildi - bajarildiAyirish + bajarildiQoshish);\n\nconst swSavedR = safeFirst('Get SW Saved', {});\nconst swSentR  = safeFirst('Get SW Sent', {});\nconst swReturnedR = safeFirst('Get SW Returned', {});\n\nconst swSavedItems = (swSavedR.results||[]).map(s => Object.assign({}, s, { _st: 'saved' }));\nconst swSentItems  = (swSentR.results||[]).map(s => Object.assign({}, s, { _st: 'sent' }));\nconst swReturnedItems = (swReturnedR.results||[]).map(s => Object.assign({}, s, { _st: 'returned' }));\n\nconst tugallanmaganSavdoSon = swSavedItems.length + swSentItems.length + swReturnedItems.length;\nconst allSW = swSavedItems.concat(swSentItems).concat(swReturnedItems);\nlet tugallanmaganSavdo = 0;\nfor (const sw of allSW) tugallanmaganSavdo += parseFloat(sw.total_price||0);\n\nconst trCreatedN = safeFirst('Get Transfers Created', {});\nconst trOnWayN = safeFirst('Get Transfers On Way', {});\nconst allTransferRaw = (trCreatedN.results||[]).concat(trOnWayN.results||[]);\n\nconst trCanceledN = safeFirst('Get Transfers Canceled', {});\nconst apiWidStr = String(apiWarehouseId);\nconst canceledRaw = (trCanceledN.results||[]).filter(t => {\n  const fromWid = String((t.from_warehouse && t.from_warehouse.id) || '');\n  return fromWid === apiWidStr;\n});\n\nconst brakCreatedN = safeFirst('Get Brak Created', {});\nconst brakOnWayN = safeFirst('Get Brak On Way', {});\nconst brakCanceledN = safeFirst('Get Brak Canceled', {});\nconst brakActiveRaw = (brakCreatedN.results||[]).concat(brakOnWayN.results||[]);\nconst brakCanceledRaw = (brakCanceledN.results||[]);\nconst brakAllRaw = brakActiveRaw.concat(brakCanceledRaw);\n\nlet transferBalance = 0;\nfor (const t of allTransferRaw) {\n  const price = parseFloat(t.document_price || t.total_price || 0);\n  const fromWid = String((t.from_warehouse && t.from_warehouse.id) || '');\n  const toWid = String((t.to_warehouse && t.to_warehouse.id) || '');\n  if (t.status === 'on_way' && toWid === apiWidStr) {\n    transferBalance += price;\n  } else if (t.status === 'created' && fromWid === apiWidStr) {\n    transferBalance -= price;\n  }\n}\n\nconst confirmedRaw = safeFirst('Get Confirmed', {});\nconst sentRawNode = safeFirst('Get Sent', {});\nconst receivedRawNode = safeFirst('Get Received', {});   // 2026-09-29: ochiq holatlar alohida so'raladi (4000 chegarasi)\nconst OPEN_ST = ['created','send','sent','received'];\nconst _seenOrd = {};\nconst allOpenOrders = (confirmedRaw.results||[]).concat(sentRawNode.results||[]).concat(receivedRawNode.results||[]).filter(o => {\n  if(!o || o.id==null) return false;\n  if(_seenOrd[o.id]) return false;\n  _seenOrd[o.id] = true;\n  return OPEN_ST.indexOf(o.status) >= 0;\n});\nconst confirmedOrders = allOpenOrders.map(o => {\n  let isTransfer = false;\n  let fromWarehouseName = '';\n  const orderIdStr = String(o.id);\n  for (const t of allTransferRaw) {\n    const cmt = String(t.comment || '');\n    const re = new RegExp('\\\\b' + orderIdStr + '\\\\b');\n    if (cmt && re.test(cmt)) {\n      const fromWid = t.from_warehouse && t.from_warehouse.id;\n      if (fromWid && fromWid !== (o.warehouse && o.warehouse.id)) {\n        isTransfer = true;\n        fromWarehouseName = (t.from_warehouse && (t.from_warehouse.name_uz || t.from_warehouse.name)) || '';\n        break;\n      }\n    }\n  }\n  return {\n    order_id: o.id, summa: parseFloat(o.total_price||0),\n    sana: o.created_datetime ? o.created_datetime.split('T')[0] : '',\n    created_datetime: o.created_datetime || '',\n    ism: (((o.user && o.user.first_name)||'')+' '+((o.user && o.user.last_name)||'')).trim(),\n    telefon: (o.user && o.user.username) || '',\n    client_id: (o.user && o.user.id) || null,\n    usertype: (o.user && o.user.role) || '',\n    warehouse_id: (o.warehouse && o.warehouse.id) || null,\n    status: o.status || '', is_transfer: isTransfer,\n    from_warehouse_name: fromWarehouseName,\n    // 2026-10-06 (Asilbek): to'lov turi va yetkazish usuli — mini app ochiq buyurtmalarda ko'rsatiladi\n    payment_method: o.payment_method || null,\n    delivery_method: o.delivery_method || null\n  };\n});\n\nconst kunHisob = (dateStr) => {\n  if (!dateStr) return 0;\n  const d = new Date(dateStr.split('T')[0]);\n  const today = new Date(bugunStr);\n  return Math.floor((today - d) / 86400000);\n};\n\nconst mapTransfer = (t) => {\n  const status = t.status;\n  const fromWid = String((t.from_warehouse && t.from_warehouse.id) || '');\n  const toWid = String((t.to_warehouse && t.to_warehouse.id) || '');\n  const masulWid = status === 'created' ? fromWid : toWid;\n  const masulContact = whContacts[masulWid] || {};\n  const createdDate = t.created_datetime ? t.created_datetime.split('T')[0] : '';\n  const trSent = (typeof t.sent_at==='string' && t.sent_at.indexOf('T')>0) ? t.sent_at : (typeof t.send_date==='string' ? t.send_date : '');\n  const sendDate = trSent ? trSent.split('T')[0] : '';\n  const kunOtgan = status === 'created' ? kunHisob(createdDate) : kunHisob(sendDate);\n  let kutilganYetkazish = null;\n  if (status === 'on_way' && trSent && fromWid && toWid) {\n    kutilganYetkazish = calcEta(fromWid, toWid, trSent);\n  }\n  return {\n    id: t.id, status,\n    from_warehouse: (t.from_warehouse && (t.from_warehouse.name_uz || t.from_warehouse.name)) || '',\n    from_warehouse_id: fromWid,\n    to_warehouse: (t.to_warehouse && (t.to_warehouse.name_uz || t.to_warehouse.name)) || '',\n    to_warehouse_id: toWid,\n    document_price: parseFloat(t.document_price||t.total_price||0),\n    executor_name: (((t.executor && t.executor.first_name)||'')+' '+((t.executor && t.executor.last_name)||'')).trim(),\n    masul_ism: masulContact.ism || '',\n    masul_telefon: masulContact.telefon || '',\n    masul_warehouse_name: masulContact.warehouse_name || (status === 'created' ? ((t.from_warehouse && t.from_warehouse.name)||'') : ((t.to_warehouse && t.to_warehouse.name)||'')),\n    masul_warehouse_id: masulWid,\n    created_date: createdDate,\n    created_datetime: t.created_datetime || '',\n    send_date: sendDate,\n    send_datetime: trSent,\n    kun_otgan: kunOtgan,\n    comment: t.comment || '',\n    is_auto: kutilganYetkazish !== null,\n    kutilgan_yetkazish: kutilganYetkazish\n  };\n};\n\nconst allTransfers = allTransferRaw.map(mapTransfer)\n  .concat(canceledRaw.map(mapTransfer))\n  .sort((a, b) => b.kun_otgan - a.kun_otgan);\n\nconst brakTransfers = brakAllRaw.map(mapTransfer)\n  .sort((a, b) => b.kun_otgan - a.kun_otgan);\n\nconst debtorsRaw = safeFirst('Get Debtors', {});\nconst debtors = debtorsRaw.results || [];\nconst summary = debtorsRaw.summary || {};\nlet muddatiUtgan = 0;\nconst allUsers = debtors\n  .filter(d => d.warehouse_id == apiWarehouseId && d.total_debt > 0)\n  .map(d => {\n    const wallet = parseFloat(d.wallet_balance)||0;\n    const total = parseFloat(d.total_debt)||0;\n    const outdated = parseFloat(d.total_outdated_debts||0);\n    if (outdated > 0) muddatiUtgan += Math.max(0, outdated - wallet);\n    return {\n      ism: ((d.first_name||'')+' '+(d.last_name||'')).trim(),\n      telefon: (d.username||'').toString(),\n      summa: total, total_debt: total, otgan_summa: outdated,\n      wallet_balance: wallet, debt_limit: parseFloat(d.debt_limit||0),\n      user_id: d.user_id,\n      usertype: d.role || d.user_type || d.usertype || ''\n    };\n  }).filter(d => d.summa > 0);\n\nlet qarzFakt = Math.abs(parseFloat(summary.total_debt) || 0);\nlet qarz_source = 'aros';\nif (qarzFakt === 0 && isAksessuar) {\n  const sheetsQarz = parseFloat(filial.qarz_fakt) || 0;\n  if (sheetsQarz > 0) {\n    qarzFakt = sheetsQarz;\n    qarz_source = 'sheets_fallback';\n  }\n}\n\nconst oylikPlan = parseFloat(filial.plan) || 0;\nconst oylikQarzLimit = parseFloat(filial.qarz_limit) || 0;\nconst kunlikPlan = oyKunlari > 0 ? oylikPlan / oyKunlari : 0;\nconst kunlikQarzLimit = oyKunlari > 0 ? oylikQarzLimit / oyKunlari : 0;\n\n// ADMIN OVERRIDE (filial_plan_half) — bor bo'lsa shu ustun turadi\nlet yarimPlan, yarimQarzLimit, planSource;\nconst hasOv = filial.has_plan_override === true && parseFloat(filial.ov_plan) > 0;\nif (hasOv) {\n  yarimPlan = Math.round(parseFloat(filial.ov_plan));\n  const ovQL = parseFloat(filial.ov_qarz_limit) || 0;\n  yarimQarzLimit = ovQL > 0 ? Math.round(ovQL) : Math.round(kunlikQarzLimit * yarimKunlari);\n  planSource = 'override';\n} else {\n  yarimPlan = Math.round(kunlikPlan * yarimKunlari);\n  yarimQarzLimit = Math.round(kunlikQarzLimit * yarimKunlari);\n  planSource = 'sheets';\n}\n\nlet foiz, prognoz, prognozFoiz, qoldi;\nconst ISH_BOSHI = 8;\nconst ISH_OXIRI = 20;\nconst ISH_SOATI = ISH_OXIRI - ISH_BOSHI;\n\nconst curHour = nowUZB.getUTCHours();\nconst curMin = nowUZB.getUTCMinutes();\nlet bugunIshSoati = 0;\nif (!bugunDayOff) {\n  if (curHour < ISH_BOSHI) bugunIshSoati = 0;\n  else if (curHour >= ISH_OXIRI) bugunIshSoati = ISH_SOATI;\n  else bugunIshSoati = (curHour - ISH_BOSHI) + (curMin / 60);\n}\n\nconst otganIshSoati = bugunYarimIshKun * ISH_SOATI + bugunIshSoati;\nconst jamiYarimIshSoati = yarimIshKunlari * ISH_SOATI;\nconst ratio = otganIshSoati > 0 ? jamiYarimIshSoati / otganIshSoati : 0;\n\nfoiz = yarimPlan > 0 ? Math.round(bajarildi/yarimPlan*100) : 0;\nprognoz = Math.round(bajarildi * ratio);\nprognozFoiz = yarimPlan > 0 ? Math.round(prognoz/yarimPlan*100) : 0;\nqoldi = yarimPlan-bajarildi > 0 ? yarimPlan-bajarildi : 0;\n\nconst cacheData = {\n  filial: filial.filial, warehouse_id: warehouseId,\n  api_warehouse_id: apiWarehouseId,\n  brak_warehouse_id: brakWarehouseId,\n  profil: profil, is_franchise: isFranchise, skip_aros: skipAros,\n  bajarildi_source, qarz_source, savdo_source, plan_source: planSource,\n  plan: yarimPlan, oylik_plan: oylikPlan,\n  qarz_limit: yarimQarzLimit, oylik_qarz_limit: oylikQarzLimit,\n  hodim_plan: parseFloat(filial.ov_hodim_plan) || 0,\n  fiksa: parseFloat(filial.ov_fiksa) || 0,\n  qarz_fakt: qarzFakt, savdo_fakt: parseFloat(filial.savdo_fakt) || 0,\n  oy: filial.oy, oy_raqami: filial.oy_raqami, yil: filial.yil,\n  oy_yarim: oyYarim, yarim_start_kun: yarimStartKun, yarim_end_kun: yarimEndKun,\n  yarim_kunlari: yarimKunlari, bugun_yarim: bugunYarim,\n  yarim_ish_kunlari: yarimIshKunlari, bugun_yarim_ish_kun: bugunYarimIshKun,\n  metabase_start_date: filial.metabase_start_date, metabase_end_date: filial.metabase_end_date,\n  orders_summa: ordersSumma, returns_summa: returnsSumma,\n  bajarildi_ayirish: bajarildiAyirish,\n  bajarildi_qoshish: bajarildiQoshish,\n  bajarildi, foiz, qoldi, prognoz, prognoz_foiz: prognozFoiz,\n  prognoz_yetishmaydi: yarimPlan-prognoz > 0 ? yarimPlan-prognoz : 0,\n  bugun, oy_kunlari: oyKunlari,\n  ish_kunlari: yarimIshKunlari, day_off_soni: dayOffSoni,\n  bugun_ish_kun: bugunYarimIshKun, bugun_day_off: bugunDayOff,\n  day_offs: dayOffs, ombor_summa_usd: omborSummaUsd,\n  ombor_mahsulot_soni: omborMahsulotSoni,\n  ombor_source: omborSource,\n  ombor_brak_usd: omborBrakUsd,\n  filialda_turgan_pul: filialdaTurganPul, filialda_turgan_kun: filialdaTurganKun,\n  transfer_balance: transferBalance,\n  tugallanmagan_savdo: tugallanmaganSavdo, tugallanmagan_savdo_son: tugallanmaganSavdoSon,\n  swItems: allSW.map(sw => {\n    const swPhone = (sw.phone_number||'').replace(/\\D/g,'');\n    let clientId = null;\n    let userType = '';\n    if (swPhone) {\n      const matched = allUsers.find(u => (u.telefon||'').replace(/\\D/g,'') === swPhone);\n      if (matched) { clientId = matched.user_id; userType = matched.usertype || ''; }\n    }\n    return {\n      id: sw.id, total_price: sw.total_price,\n      sana: sw.sent_at ? sw.sent_at.split('T')[0] : '',\n      created_datetime: sw.sent_at || '',\n      customer: sw.customer || '', phone: sw.phone_number || '',\n      client_id: clientId, usertype: userType,\n      status: sw._st || sw.status || ''\n    };\n  }),\n  confirmedOrders, allUsers, transfers: allTransfers,\n  brak_transfers: brakTransfers,\n  summary: { yigilgan: summary.total_wallet_balance||0, jami_mjoz: allUsers.length, muddati_utgan: muddatiUtgan },\n  updated_at_str\n};\nreturn [{ json: { \n  warehouse_id: String(warehouseId),\n  oy_yarim: String(oyYarim),\n  data: JSON.stringify(cacheData)\n} }];"
+    },
+    "id": "92dc6c90-d428-4017-891d-fd6385562da6",
+    "name": "Build Cache",
+    "type": "n8n-nodes-base.code",
+    "typeVersion": 2,
+    "position": [
+     1104,
+     304
+    ]
+   },
+   {
+    "parameters": {
+     "operation": "executeQuery",
+     "query": "INSERT INTO cache_filial (warehouse_id, oy_yarim, data, updated_at)\nVALUES ($1::int, $2::int, $3::jsonb, NOW())\nON CONFLICT (warehouse_id, oy_yarim) DO UPDATE \nSET data = EXCLUDED.data, updated_at = NOW()",
+     "options": {
+      "queryReplacement": "={{ [parseInt($json.warehouse_id), parseInt($json.oy_yarim), $json.data] }}"
+     }
+    },
+    "id": "e5953c29-829e-4e57-99cd-e617f5989c2d",
+    "name": "Save to Postgres",
+    "type": "n8n-nodes-base.postgres",
+    "typeVersion": 2.6,
+    "position": [
+     1344,
+     304
+    ]
+   },
+   {
+    "parameters": {
+     "options": {}
+    },
+    "id": "309e6064-27de-42a0-9df9-08a2ad406691",
+    "name": "Loop Over Filials",
+    "type": "n8n-nodes-base.splitInBatches",
+    "typeVersion": 3,
+    "position": [
+     240,
+     304
+    ]
+   },
+   {
+    "parameters": {
+     "url": "=https://api.aros.uz/api/admin/orders/?page=1&page_size=4000&status=received&warehouse={{$('Loop Over Filials').item.json.api_warehouse_id}}&created_datetime_after={{new Date(new Date().getTime()+5*60*60*1000).getUTCFullYear()}}-01-01&created_datetime_before={{new Date(new Date().getTime()+5*60*60*1000).toISOString().split('T')[0]}}",
+     "authentication": "genericCredentialType",
+     "genericAuthType": "httpBasicAuth",
+     "options": {
+      "response": {
+       "response": {
+        "neverError": true
+       }
+      }
+     }
+    },
+    "id": "309270e2-a9d3-439b-bbab-1bcc275ee8db",
+    "name": "Get Received",
+    "type": "n8n-nodes-base.httpRequest",
+    "typeVersion": 4.4,
+    "position": [
+     844,
+     800
+    ],
+    "onError": "continueRegularOutput"
+   }
+  ],
+  "connections": {
+   "Every 1 Hour": {
+    "main": [
+     [
+      {
+       "node": "Get All Plans",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get All Plans": {
+    "main": [
+     [
+      {
+       "node": "Get All Warehouses",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get All Warehouses": {
+    "main": [
+     [
+      {
+       "node": "Get Filial Plan Half PG",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Filial Plan Half PG": {
+    "main": [
+     [
+      {
+       "node": "Get Last Ombor PG",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Last Ombor PG": {
+    "main": [
+     [
+      {
+       "node": "Get Y1 Archive PG",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Y1 Archive PG": {
+    "main": [
+     [
+      {
+       "node": "Get All DayOffs",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get All DayOffs": {
+    "main": [
+     [
+      {
+       "node": "Get Filial Kassa PG",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Filial Kassa PG": {
+    "main": [
+     [
+      {
+       "node": "Get SLA Map PG",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get SLA Map PG": {
+    "main": [
+     [
+      {
+       "node": "Prepare Filials",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Prepare Filials": {
+    "main": [
+     [
+      {
+       "node": "Loop Over Filials",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Debtors": {
+    "main": [
+     [
+      {
+       "node": "Get Transfers Created",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Transfers Created": {
+    "main": [
+     [
+      {
+       "node": "Get Transfers On Way",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Transfers On Way": {
+    "main": [
+     [
+      {
+       "node": "Get Transfers Canceled",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Transfers Canceled": {
+    "main": [
+     [
+      {
+       "node": "Get Brak Created",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Brak Created": {
+    "main": [
+     [
+      {
+       "node": "Get Brak On Way",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Brak On Way": {
+    "main": [
+     [
+      {
+       "node": "Get Brak Canceled",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Brak Canceled": {
+    "main": [
+     [
+      {
+       "node": "Get Cum End",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Cum End": {
+    "main": [
+     [
+      {
+       "node": "Get Cum Start",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Cum Start": {
+    "main": [
+     [
+      {
+       "node": "Get SW Saved",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get SW Saved": {
+    "main": [
+     [
+      {
+       "node": "Get SW Sent",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get SW Sent": {
+    "main": [
+     [
+      {
+       "node": "Get SW Returned",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get SW Returned": {
+    "main": [
+     [
+      {
+       "node": "Get Confirmed",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Confirmed": {
+    "main": [
+     [
+      {
+       "node": "Get Sent",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Sent": {
+    "main": [
+     [
+      {
+       "node": "Get Received",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Warehouse Contacts PG": {
+    "main": [
+     [
+      {
+       "node": "Build Cache",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Build Cache": {
+    "main": [
+     [
+      {
+       "node": "Save to Postgres",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Save to Postgres": {
+    "main": [
+     [
+      {
+       "node": "Loop Over Filials",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Loop Over Filials": {
+    "main": [
+     [
+      {
+       "node": "Done",
+       "type": "main",
+       "index": 0
+      }
+     ],
+     [
+      {
+       "node": "Get Debtors",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Received": {
+    "main": [
+     [
+      {
+       "node": "Get Stock API",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   },
+   "Get Stock API": {
+    "main": [
+     [
+      {
+       "node": "Get Warehouse Contacts PG",
+       "type": "main",
+       "index": 0
+      }
+     ]
+    ]
+   }
+  }
+ },
+ "tags": [],
+ "meta": {
+  "aiBuilderAssisted": true
+ },
+ "parentFolderId": null,
+ "description": "Cache Builder: Y2 chegara orderlari fix. Get Report endi to'liq oy (01->bugun), Y2 uchun Y1 arxiv ayiriladi (full minus Y1). Get Y1 Archive PG node qo'shildi. Ombor fallback saqlandi.",
+ "scopes": [
+  "workflow:create",
+  "workflow:delete",
+  "workflow:execute",
+  "workflow:execute-chat",
+  "workflow:list",
+  "workflow:move",
+  "workflow:publish",
+  "workflow:read",
+  "workflow:share",
+  "workflow:unpublish",
+  "workflow:unshare",
+  "workflow:update",
+  "workflow:updateRedactionSetting"
+ ],
+ "canExecute": true
+}
