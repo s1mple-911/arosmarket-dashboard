@@ -3375,7 +3375,7 @@ function renderDashNow(){
 
   // 2026-12-12 (Asilbek): leaderboard — 2 guruh: KATTA FILIALLAR (9 ta) va KICHIK FILIALLAR (9 ta), har guruhda hammasi, prognoz_foiz bo'yicha.
   // Katta ro'yxati qo'lda (warehouse_id, dashboard id). Qolgan plan>0 va franshiza bo'lmagan filiallar — kichik. Franshiza kartasi faqat franshiza foydalanuvchisiga.
-  var KATTA_FILIALLAR = ['37','103','33','1','35','102','100','104','5']; // C8, Izza aks, Asosiy, Malika, Samarqand, Qarshi Bahor aks, 43-Do'kon, Qarshi shourum, Farg'ona
+  var KATTA_FILIALLAR = ['37','33','103','61','35','1','102','100','104']; // Asilbek ro'yxati 12.12: O'rikzor C8, Qarshi Asosiy, Izza aks, Izza zapchast, Samarqand, Malika 18A, Bahor aks, O'rikzor 43 aks, Qarshi Shourum aks
   if(allFiliallar && allFiliallar.length>0){
     var myWid = String(wid || userData.warehouse_id || '');
     var myProfil = (filialData && filialData.profil) ? filialData.profil : (filialData && filialData.is_franchise ? 'Franshiza' : 'Zapchast');
