@@ -145,7 +145,7 @@ var HISTORY_API  = API + '/aros-davomat-history';
 var STATS_API   = API + '/aros-cache-stats';
 function postForm(url,obj){ var b=Object.keys(obj).map(function(k){ var v=obj[k]; return encodeURIComponent(k)+'='+encodeURIComponent(v==null?'':v); }).join('&'); return fetch(url,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b}); }
 var MODEL_URL = 'https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.13/model';
-var CEO_IDS = ['1255605633','8236030365','1432724','1373701411','331245247'];
+var CEO_IDS = ['1255605633','8236030365','1432724','1373701411','331245247','5384589051'];
 var FACE_MATCH_THRESHOLD = 0.5;  // past = qattiqroq
 var EAR_CLOSED = 0.21, EAR_OPEN = 0.27;  // blink chegaralari
 
